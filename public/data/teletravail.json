@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-13T19:39:21.461Z",
+ "majLe": "2026-12-14T21:54:19.773Z",
  "sources": {
   "remotive": {
    "nom": "Remotive",
@@ -25,2033 +25,322 @@
  "offres": [
   {
    "techs": [
-    "React"
+    "PostgreSQL",
+    "Supabase"
    ],
-   "experience": 7,
-   "id": "himalayas-https://himalayas.app/companies/magnify/jobs/engineering-manager",
-   "source": "himalayas",
-   "titre": "Engineering Manager",
-   "entreprise": "Magnify",
-   "lieu": "Worldwide",
+   "id": "jobicy-168900",
+   "source": "jobicy",
+   "titre": "Product Manager - Administration & Governance",
+   "entreprise": "Supabase",
+   "lieu": "Anywhere",
    "zone": "monde",
    "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer",
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/magnify/jobs/engineering-manager?utm_source=api"
-  },
-  {
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/laulau/jobs/executive-assistant",
-   "source": "himalayas",
-   "titre": "Executive Assistant",
-   "entreprise": "LAULAU",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-partiel",
-   "categorie": "support",
-   "salaire": "11 USD /h",
-   "tags": [
-    "Human Resources"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/laulau/jobs/executive-assistant?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/stereoking/jobs/remote-customer-service",
-   "source": "himalayas",
-   "titre": "Remote Customer Service",
-   "entreprise": "Stereoking",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "45k–73k USD /an",
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/stereoking/jobs/remote-customer-service?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share",
-   "source": "himalayas",
-   "titre": "Your own outsourced finance desk: monthly allowance from day one + profit share",
-   "entreprise": "Arkscale Ventures",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "contrat",
    "categorie": "finance",
    "salaire": null,
    "tags": [
-    "Finance"
+    "Product & Operations"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-01-11",
-   "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-outsourced-finance-desk-monthly-allowance-from-day-one-profit-share?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/dragonfly-homes-by-mindy-llc/jobs/live-chat-agent",
-   "source": "himalayas",
-   "titre": "Live Chat Agent",
-   "entreprise": "Dragonfly Homes by Mindy, LLC",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "25k–35k USD /an",
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/dragonfly-homes-by-mindy-llc/jobs/live-chat-agent?utm_source=api"
-  },
-  {
-   "experience": 8,
-   "id": "himalayas-https://himalayas.app/companies/clera/jobs/core-systems-engineer",
-   "source": "himalayas",
-   "titre": "Core Systems Engineer",
-   "entreprise": "Clera",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "100k–250k USD /an",
-   "tags": [
-    "Operations",
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/clera/jobs/core-systems-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/meliore-foundation/jobs/associate-director-global-information-innovation",
-   "source": "himalayas",
-   "titre": "Associate Director, Global Information Innovation",
-   "entreprise": "Meliore Foundation",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "contrat",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/meliore-foundation/jobs/associate-director-global-information-innovation?utm_source=api"
-  },
-  {
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/micro1/jobs/lawyer-4100163259",
-   "source": "himalayas",
-   "titre": "Lawyer",
-   "entreprise": "micro1",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "contrat",
-   "categorie": "finance",
-   "salaire": "75–90 USD /h",
-   "tags": [
-    "Legal"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/micro1/jobs/lawyer-4100163259?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://jobicy.com/jobs/168900-product-manager-administration-governance"
   },
   {
    "techs": [
-    "Java",
-    "Python",
     "TypeScript",
-    "React",
-    "Kotlin"
-   ],
-   "experience": 8,
-   "id": "himalayas-https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data",
-   "source": "himalayas",
-   "titre": "Senior Backend Engineer, Real-Time Data",
-   "entreprise": "Clera",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Developer",
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/clera/jobs/senior-backend-engineer-real-time-data?utm_source=api"
-  },
-  {
-   "techs": [
-    "React Native"
-   ],
-   "experience": 10,
-   "id": "himalayas-https://himalayas.app/companies/clera/jobs/senior-mobile-engineer",
-   "source": "himalayas",
-   "titre": "Senior Mobile Engineer",
-   "entreprise": "Clera",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/clera/jobs/senior-mobile-engineer?utm_source=api"
-  },
-  {
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/cox-enterprises/jobs/mobile-diesel-mechanic-ii-m-f-weekends-as-neeeded-7642361793",
-   "source": "himalayas",
-   "titre": "Mobile Diesel Mechanic II (M-F) Weekends as neeeded",
-   "entreprise": "Cox Enterprises",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "35.29–52.88 USD /h",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/cox-enterprises/jobs/mobile-diesel-mechanic-ii-m-f-weekends-as-neeeded-7642361793?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/leidos/jobs/bim-revit-subject-matter-expert-sme",
-   "source": "himalayas",
-   "titre": "BIM / Revit Subject Matter Expert (SME)",
-   "entreprise": "Leidos",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": "95k–172k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/leidos/jobs/bim-revit-subject-matter-expert-sme?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/beazley-security/jobs/assistant-cyber-services-manager",
-   "source": "himalayas",
-   "titre": "Assistant Cyber Services Manager",
-   "entreprise": "Beazley Security",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/beazley-security/jobs/assistant-cyber-services-manager?utm_source=api"
-  },
-  {
-   "experience": 7,
-   "id": "himalayas-https://himalayas.app/companies/indeed-jobs/jobs/brand-and-advertising-manager",
-   "source": "himalayas",
-   "titre": "Brand and Advertising Manager",
-   "entreprise": "Indeed",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": "79k–145k USD /an",
-   "tags": [
-    "Marketing",
-    "Product"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/indeed-jobs/jobs/brand-and-advertising-manager?utm_source=api"
-  },
-  {
-   "techs": [
-    "Kubernetes",
-    "AWS"
-   ],
-   "experience": 10,
-   "id": "himalayas-https://himalayas.app/companies/general-dynamics-information-technology/jobs/cloud-network-engineering-team-lead",
-   "source": "himalayas",
-   "titre": "Cloud & Network Engineering Team Lead",
-   "entreprise": "General Dynamics Information Technology",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "149k–201k USD /an",
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/cloud-network-engineering-team-lead?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/just-eat-takeaway-com/jobs/manager-data-engineering-logistics",
-   "source": "himalayas",
-   "titre": "Manager, Data Engineering - Logistics",
-   "entreprise": "Just Eat Takeaway.com",
-   "lieu": "Canada",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "112k–145k CAD /an",
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/just-eat-takeaway-com/jobs/manager-data-engineering-logistics?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/castro-partners/jobs/docente-esperto-appalti-pubblici-rup-ed-europrogettazione",
-   "source": "himalayas",
-   "titre": "Docente / Esperto Appalti Pubblici, RUP ed Europrogettazione",
-   "entreprise": "Castro & Partners",
-   "lieu": "Italy",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "finance",
-   "salaire": "30–50 EUR /h",
-   "tags": [
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/castro-partners/jobs/docente-esperto-appalti-pubblici-rup-ed-europrogettazione?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/onward-climate/jobs/outbound-b2c-sales-representative",
-   "source": "himalayas",
-   "titre": "Outbound B2C Sales Representative",
-   "entreprise": "Onward Climate",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "23–24 USD /h",
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/onward-climate/jobs/outbound-b2c-sales-representative?utm_source=api"
-  },
-  {
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/ge-vernova/jobs/lead-field-service-engineer-datacenter-bess-1063208483",
-   "source": "himalayas",
-   "titre": "Lead Field Service Engineer - Datacenter BESS",
-   "entreprise": "GE Vernova",
-   "lieu": "Canada",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "113k–169k CAD /an",
-   "tags": [
-    "Hardware Engineer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ge-vernova/jobs/lead-field-service-engineer-datacenter-bess-1063208483?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/evercommerce/jobs/everpro-manager-of-member-experience",
-   "source": "himalayas",
-   "titre": "EverPro - Manager of Member Experience",
-   "entreprise": "EverCommerce",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "110k–120k USD /an",
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/evercommerce/jobs/everpro-manager-of-member-experience?utm_source=api"
-  },
-  {
-   "techs": [
-    "AWS",
-    "Azure"
-   ],
-   "experience": 7,
-   "id": "himalayas-https://himalayas.app/companies/wealth-enhancement/jobs/sr-security-engineer",
-   "source": "himalayas",
-   "titre": "Sr. Security Engineer",
-   "entreprise": "Wealth Enhancement",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "140k–150k USD /an",
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/wealth-enhancement/jobs/sr-security-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/rimini-street-inc/jobs/tax-engagement-manager",
-   "source": "himalayas",
-   "titre": "Tax Engagement Manager",
-   "entreprise": "Rimini Street, Inc",
-   "lieu": "France",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Product",
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/rimini-street-inc/jobs/tax-engagement-manager?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/autracon-mietspector/jobs/telesales-freelancer-m-w-d-b2b-saas-provision-remote",
-   "source": "himalayas",
-   "titre": "Telesales-Freelancer (m/w/d) – B2B SaaS, Provision, Remote",
-   "entreprise": "Autracon / Mietspector",
-   "lieu": "Austria, Germany, Switzerland",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "ventes",
-   "salaire": "1–2 EUR /h",
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/autracon-mietspector/jobs/telesales-freelancer-m-w-d-b2b-saas-provision-remote?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/corerestore/jobs/freelancer-m-w-d-100-remote-flexible-selbststandige-tatigkeit",
-   "source": "himalayas",
-   "titre": "Freelancer (m/w/d) – 100 % Remote | Flexible selbstständige Tätigkeit",
-   "entreprise": "CoreRestore",
-   "lieu": "Germany",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/corerestore/jobs/freelancer-m-w-d-100-remote-flexible-selbststandige-tatigkeit?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/honeywell-international-inc/jobs/product-management-lead",
-   "source": "himalayas",
-   "titre": "Product Management Lead",
-   "entreprise": "Honeywell International Inc.",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/honeywell-international-inc/jobs/product-management-lead?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/ansrsource/jobs/freelance-subject-matter-expert-advance-mathematics",
-   "source": "himalayas",
-   "titre": "Freelance Subject Matter Expert - Advance Mathematics",
-   "entreprise": "Ansrsource",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-partiel",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ansrsource/jobs/freelance-subject-matter-expert-advance-mathematics?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/cognacore-llc/jobs/construction-estimator-and-takeoff-specialist-remote-lima-peru",
-   "source": "himalayas",
-   "titre": "Construction Estimator and Takeoff Specialist, Remote (Lima, Peru)",
-   "entreprise": "CognaCore LLC",
-   "lieu": "Peru",
-   "zone": "autre",
-   "type": "contrat",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Hardware Engineer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/cognacore-llc/jobs/construction-estimator-and-takeoff-specialist-remote-lima-peru?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/jj-s-legacy/jobs/help-desk-analyst",
-   "source": "himalayas",
-   "titre": "Help Desk Analyst",
-   "entreprise": "JJ's Legacy",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "55k–75k USD /an",
-   "tags": [
-    "Operations",
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/jj-s-legacy/jobs/help-desk-analyst?utm_source=api"
-  },
-  {
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/honeywell-international-inc/jobs/sr-tech-supp-professional",
-   "source": "himalayas",
-   "titre": "Sr Tech Supp Professional",
-   "entreprise": "Honeywell International Inc.",
-   "lieu": "Hong Kong",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Service",
-    "Operations",
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/honeywell-international-inc/jobs/sr-tech-supp-professional?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/northstar-travel-company/jobs/associate-travel-advisor-independent-contractor",
-   "source": "himalayas",
-   "titre": "Associate Travel Advisor (Independent Contractor)",
-   "entreprise": "Northstar Travel Company",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "contrat",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/northstar-travel-company/jobs/associate-travel-advisor-independent-contractor?utm_source=api"
-  },
-  {
-   "experience": 15,
-   "id": "himalayas-https://himalayas.app/companies/401go/jobs/senior-regional-vice-president-retirement-plan-distribution-financial-advisor",
-   "source": "himalayas",
-   "titre": "Senior Regional Vice President, Retirement Plan Distribution (Financial Advisor",
-   "entreprise": "401GO",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/401go/jobs/senior-regional-vice-president-retirement-plan-distribution-financial-advisor?utm_source=api"
-  },
-  {
-   "techs": [
-    "Java",
-    "Python",
-    "SQL",
-    "Docker",
-    "Kubernetes",
-    "AWS",
-    "Azure",
-    "GCP"
-   ],
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/twilio/jobs/machine-learning-engineer-l2",
-   "source": "himalayas",
-   "titre": "Machine Learning Engineer L2",
-   "entreprise": "Twilio",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "131k–193k USD /an",
-   "tags": [
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/twilio/jobs/machine-learning-engineer-l2?utm_source=api"
-  },
-  {
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/davina-group-industrial-supply/jobs/billing-specialist-davina-group",
-   "source": "himalayas",
-   "titre": "Billing Specialist-Davina Group",
-   "entreprise": "Davina Group Industrial Supply",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": "38k–62k USD /an",
-   "tags": [
-    "Finance"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/davina-group-industrial-supply/jobs/billing-specialist-davina-group?utm_source=api"
-  },
-  {
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/synectics-for-management-decisions-inc/jobs/data-steward",
-   "source": "himalayas",
-   "titre": "Data Steward",
-   "entreprise": "Synectics for Management Decisions Inc",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "112k–130k USD /an",
-   "tags": [
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/synectics-for-management-decisions-inc/jobs/data-steward?utm_source=api"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/indeed-jobs/jobs/client-insights-analytics-senior-strategist-i",
-   "source": "himalayas",
-   "titre": "Client Insights + Analytics Senior Strategist I",
-   "entreprise": "Indeed",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "63k–132k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/indeed-jobs/jobs/client-insights-analytics-senior-strategist-i?utm_source=api"
-  },
-  {
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/danaher/jobs/sales-representative",
-   "source": "himalayas",
-   "titre": "Sales Representative",
-   "entreprise": "Danaher",
-   "lieu": "Mexico",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/danaher/jobs/sales-representative?utm_source=api"
-  },
-  {
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/ge-vernova/jobs/ge-vernova-commercial-development-program-us-2027-1",
-   "source": "himalayas",
-   "titre": "GE Vernova Commercial Development Program - US 2027-1",
-   "entreprise": "GE Vernova",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "85k–86k USD /an",
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ge-vernova/jobs/ge-vernova-commercial-development-program-us-2027-1?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/mindrift/jobs/health-lab-test-results-freelance-document-data-contributor-8838138115",
-   "source": "himalayas",
-   "titre": "Health Lab Test Results - Freelance Document Data Contributor",
-   "entreprise": "Mindrift",
-   "lieu": "Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/mindrift/jobs/health-lab-test-results-freelance-document-data-contributor-8838138115?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/savista/jobs/registry-intern",
-   "source": "himalayas",
-   "titre": "Registry Intern",
-   "entreprise": "Savista",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "stage",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/savista/jobs/registry-intern?utm_source=api"
-  },
-  {
-   "techs": [
-    ".NET",
-    "C#",
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "SQL",
+    "Node.js",
     "PostgreSQL",
     "Docker",
+    "Supabase"
+   ],
+   "experience": 5,
+   "id": "jobicy-168891",
+   "source": "jobicy",
+   "titre": "Software Engineer - AI Tooling Infrastructure",
+   "entreprise": "Supabase",
+   "lieu": "Anywhere",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "data",
+   "salaire": null,
+   "tags": [
+    "DevOps & Infrastructure"
+   ],
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure"
+  },
+  {
+   "techs": [
+    "PostgreSQL",
     "Kubernetes",
-    "Azure"
+    "AWS",
+    "Supabase"
    ],
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/public-partnerships-llc/jobs/software-engineer-2",
-   "source": "himalayas",
-   "titre": "Software Engineer 2",
-   "entreprise": "Public Partnerships LLC",
-   "lieu": "United States",
-   "zone": "autre",
+   "id": "jobicy-168883",
+   "source": "jobicy",
+   "titre": "Software Engineer - Turso",
+   "entreprise": "Supabase",
+   "lieu": "Anywhere",
+   "zone": "monde",
    "type": "temps-plein",
    "categorie": "dev",
-   "salaire": "86k–114k USD /an",
+   "salaire": null,
    "tags": [
-    "Developer"
+    "Software Engineering"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/public-partnerships-llc/jobs/software-engineer-2?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://jobicy.com/jobs/168883-software-engineer-turso"
   },
   {
    "techs": [
-    "C#",
-    "Java",
-    "React",
-    "Angular"
+    "PostgreSQL",
+    "Supabase"
    ],
-   "id": "himalayas-https://himalayas.app/companies/atos/jobs/full-stack-engineer-remote-home-gb",
-   "source": "himalayas",
-   "titre": "Full Stack Engineer (Remote Home, GB)",
-   "entreprise": "Atos",
-   "lieu": "United Kingdom",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/atos/jobs/full-stack-engineer-remote-home-gb?utm_source=api"
-  },
-  {
-   "experience": 6,
-   "id": "himalayas-https://himalayas.app/companies/bigbear-ai/jobs/senior-customer-success-manager",
-   "source": "himalayas",
-   "titre": "Senior Customer Success Manager",
-   "entreprise": "BigBear.ai",
-   "lieu": "United States",
-   "zone": "autre",
+   "id": "jobicy-168872",
+   "source": "jobicy",
+   "titre": "Head of New Media",
+   "entreprise": "Supabase",
+   "lieu": "Anywhere",
+   "zone": "monde",
    "type": "temps-plein",
    "categorie": "ventes",
    "salaire": null,
    "tags": [
-    "Customer Service",
-    "Sales"
+    "Marketing & Sales"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/bigbear-ai/jobs/senior-customer-success-manager?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/mro-corp/jobs/senior-clinical-data-abstractor-vqi-full-time",
-   "source": "himalayas",
-   "titre": "Senior Clinical Data Abstractor -VQI - Full-Time",
-   "entreprise": "MRO Corp",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "26–33 USD /h",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/mro-corp/jobs/senior-clinical-data-abstractor-vqi-full-time?utm_source=api"
-  },
-  {
-   "experience": 75,
-   "id": "himalayas-https://himalayas.app/companies/world-vision/jobs/technical-director-strategic-research-evidence",
-   "source": "himalayas",
-   "titre": "Technical Director, Strategic Research & Evidence",
-   "entreprise": "World Vision",
-   "lieu": "United Kingdom",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "103k–137k USD /an",
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/world-vision/jobs/technical-director-strategic-research-evidence?utm_source=api"
-  },
-  {
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/concentrix/jobs/automotive-marketing-sales-associate-3057262376",
-   "source": "himalayas",
-   "titre": "Automotive Marketing Sales Associate",
-   "entreprise": "Concentrix",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "19–21 USD /h",
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/concentrix/jobs/automotive-marketing-sales-associate-3057262376?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/bigbear-ai/jobs/forward-deployed-engineer",
-   "source": "himalayas",
-   "titre": "Forward Deployed Engineer",
-   "entreprise": "BigBear.ai",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Developer",
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/bigbear-ai/jobs/forward-deployed-engineer?utm_source=api"
-  },
-  {
-   "experience": 8,
-   "id": "himalayas-https://himalayas.app/companies/aventiv-technologies/jobs/project-architect",
-   "source": "himalayas",
-   "titre": "Project Architect",
-   "entreprise": "Aventiv Technologies",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "133k–151k USD /an",
-   "tags": [
-    "Developer",
-    "Hardware Engineer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/aventiv-technologies/jobs/project-architect?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/faith-technologies-inc/jobs/epc-preconstruction-manager",
-   "source": "himalayas",
-   "titre": "EPC Preconstruction Manager",
-   "entreprise": "Faith Technologies, Inc.",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/faith-technologies-inc/jobs/epc-preconstruction-manager?utm_source=api"
-  },
-  {
-   "experience": 4,
-   "id": "himalayas-https://himalayas.app/companies/ge-healthcare/jobs/customer-master-specialist-stratum",
-   "source": "himalayas",
-   "titre": "Customer Master Specialist – STRATUM™",
-   "entreprise": "GE HealthCare",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "65k–97k USD /an",
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ge-healthcare/jobs/customer-master-specialist-stratum?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/valnet-tech-sites/jobs/xda-computing-writer",
-   "source": "himalayas",
-   "titre": "XDA - Computing Writer",
-   "entreprise": "Valnet Tech Sites",
-   "lieu": "Canada, United States",
-   "zone": "autre",
-   "type": "contrat",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Content Creator"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/valnet-tech-sites/jobs/xda-computing-writer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/macromator-inc/jobs/marketing-consultant_apac",
-   "source": "himalayas",
-   "titre": "Marketing Consultant_APAC",
-   "entreprise": "Macromator Inc.",
-   "lieu": "South Korea",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Marketing"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/macromator-inc/jobs/marketing-consultant_apac?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/parexel/jobs/senior-regulatory-affairs-associate",
-   "source": "himalayas",
-   "titre": "Senior Regulatory Affairs Associate",
-   "entreprise": "Parexel",
-   "lieu": "Bulgaria, Croatia, Cyprus, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Romania, Serbia, Slovenia",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "Healthcare"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/parexel/jobs/senior-regulatory-affairs-associate?utm_source=api"
-  },
-  {
-   "experience": 6,
-   "id": "himalayas-https://himalayas.app/companies/breachlock/jobs/sales-engineer-offensive-security-us-remote",
-   "source": "himalayas",
-   "titre": "Sales Engineer - Offensive Security (US Remote)",
-   "entreprise": "BreachLock",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/breachlock/jobs/sales-engineer-offensive-security-us-remote?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL",
-    "Azure"
-   ],
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/ensemble-health-partners/jobs/data-engineer",
-   "source": "himalayas",
-   "titre": "Data Engineer",
-   "entreprise": "Ensemble Health Partners",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "84k–126k USD /an",
-   "tags": [
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ensemble-health-partners/jobs/data-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/squadsy/jobs/co-founder",
-   "source": "himalayas",
-   "titre": "Co-founder",
-   "entreprise": "Squadsy",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/squadsy/jobs/co-founder?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/patriot-enterprises/jobs/program-analyst",
-   "source": "himalayas",
-   "titre": "Program Analyst",
-   "entreprise": "Patriot Enterprises",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Operations",
-    "Finance",
-    "Legal",
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/patriot-enterprises/jobs/program-analyst?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/baker-tilly/jobs/sr-human-resources-business-partner-technology",
-   "source": "himalayas",
-   "titre": "Sr. Human Resources Business Partner - Technology",
-   "entreprise": "Baker Tilly",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": "105k–200k USD /an",
-   "tags": [
-    "Human Resources"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/baker-tilly/jobs/sr-human-resources-business-partner-technology?utm_source=api"
-  },
-  {
-   "experience": 12,
-   "id": "himalayas-https://himalayas.app/companies/accenture/jobs/solution-advisory-senior-manager-finance-rp",
-   "source": "himalayas",
-   "titre": "Solution Advisory Senior Manager - Finance RP",
-   "entreprise": "Accenture",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "133k–338k USD /an",
-   "tags": [
-    "Sales",
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/accenture/jobs/solution-advisory-senior-manager-finance-rp?utm_source=api"
-  },
-  {
-   "horsTeletravail": true,
-   "experience": 17,
-   "id": "himalayas-https://himalayas.app/companies/dexcom/jobs/sr-director-ai-engineering-discovery-and-co-design",
-   "source": "himalayas",
-   "titre": "Sr Director - AI Engineering, Discovery and Co-Design",
-   "entreprise": "Dexcom",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "268k–446k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/dexcom/jobs/sr-director-ai-engineering-discovery-and-co-design?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer",
-   "source": "himalayas",
-   "titre": "Teacher (m/w/d) Data Engineer",
-   "entreprise": "Digital Career Institute",
-   "lieu": "Germany",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/iron-mountain/jobs/security-clearance-administrator",
-   "source": "himalayas",
-   "titre": "Security Clearance Administrator",
-   "entreprise": "Iron Mountain",
-   "lieu": "United Kingdom",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/iron-mountain/jobs/security-clearance-administrator?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://jobicy.com/jobs/168872-head-of-new-media"
   },
   {
    "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/sedgwick/jobs/claims-examiner-liability",
-   "source": "himalayas",
-   "titre": "Claims Examiner - Liability",
-   "entreprise": "Sedgwick",
-   "lieu": "United States",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/rootstock-software-project-manager",
+   "source": "wwr",
+   "titre": "Project Manager",
+   "entreprise": "Rootstock Software",
+   "lieu": "USA Only",
    "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": "60k–80k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/sedgwick/jobs/claims-examiner-liability?utm_source=api"
-  },
-  {
-   "horsTeletravail": true,
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/amgen/jobs/obesity-content-creation-manager-obesity-and-related-conditions-u-s-remote",
-   "source": "himalayas",
-   "titre": "Obesity Content Creation Manager, Obesity and Related Conditions - U.S. Remote",
-   "entreprise": "Amgen",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "136k–184k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/amgen/jobs/obesity-content-creation-manager-obesity-and-related-conditions-u-s-remote?utm_source=api"
-  },
-  {
-   "experience": 12,
-   "id": "himalayas-https://himalayas.app/companies/accenture/jobs/solution-advisory-senior-manager-enterprise-performance-productivity",
-   "source": "himalayas",
-   "titre": "Solution Advisory Senior Manager - Enterprise Performance & Productivity",
-   "entreprise": "Accenture",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "113k–338k USD /an",
-   "tags": [
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/accenture/jobs/solution-advisory-senior-manager-enterprise-performance-productivity?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/air-conditioning-contractors-of-america/jobs/website-specialist",
-   "source": "himalayas",
-   "titre": "Website Specialist",
-   "entreprise": "Air Conditioning Contractors of America",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": "60k–70k USD /an",
-   "tags": [
-    "Marketing"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/air-conditioning-contractors-of-america/jobs/website-specialist?utm_source=api"
-  },
-  {
-   "experience": 10,
-   "id": "himalayas-https://himalayas.app/companies/equinix/jobs/senior-staff-network-architect",
-   "source": "himalayas",
-   "titre": "Senior Staff Network Architect",
-   "entreprise": "Equinix",
-   "lieu": "Canada, United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": "121k–218k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/equinix/jobs/senior-staff-network-architect?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/wolters-kluwer/jobs/senior-grc-consultant",
-   "source": "himalayas",
-   "titre": "Senior GRC Consultant",
-   "entreprise": "Wolters Kluwer",
-   "lieu": "United Kingdom",
-   "zone": "europe",
    "type": "temps-plein",
    "categorie": "support",
    "salaire": null,
    "tags": [
-    "Customer Service"
+    "Customer Support"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/wolters-kluwer/jobs/senior-grc-consultant?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/peters-und-partner/jobs/assistenz-der-geschaftsfuhrung-founder-s-associate-m-w-d-100-remote-weltw",
-   "source": "himalayas",
-   "titre": "Assistenz der Geschäftsführung / Founder's Associate (m/w/d) – 100% Remote weltw",
-   "entreprise": "Peters und Partner",
-   "lieu": "Germany",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Human Resources",
-    "Management"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/peters-und-partner/jobs/assistenz-der-geschaftsfuhrung-founder-s-associate-m-w-d-100-remote-weltw?utm_source=api"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/r1-rcm/jobs/service-delivery-analyst-7794205869",
-   "source": "himalayas",
-   "titre": "Service Delivery Analyst",
-   "entreprise": "R1 RCM",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "48k–81k USD /an",
-   "tags": [
-    "Data Science",
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/r1-rcm/jobs/service-delivery-analyst-7794205869?utm_source=api"
-  },
-  {
-   "techs": [
-    "Kubernetes",
-    "Azure"
-   ],
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/motorola-solutions/jobs/senior-quality-assurance-engineer",
-   "source": "himalayas",
-   "titre": "Senior Quality Assurance Engineer",
-   "entreprise": "Motorola Solutions",
-   "lieu": "Brazil",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/motorola-solutions/jobs/senior-quality-assurance-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/baldwin-risk-partners-llc/jobs/associate-client-success-manager-msi",
-   "source": "himalayas",
-   "titre": "Associate Client Success Manager - MSI",
-   "entreprise": "Baldwin Risk Partners, LLC",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Customer Service",
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/baldwin-risk-partners-llc/jobs/associate-client-success-manager-msi?utm_source=api"
-  },
-  {
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software",
-   "source": "himalayas",
-   "titre": "UX/UI Designer – Scientific Software",
-   "entreprise": "Agilent Technologies",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": "140k–219k USD /an",
-   "tags": [
-    "Design"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/agilent-technologies/jobs/ux-ui-designer-scientific-software?utm_source=api"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/walmart-com/jobs/senior-manager-site-merchandising",
-   "source": "himalayas",
-   "titre": "Senior Manager, Site Merchandising",
-   "entreprise": "Walmart - Internal",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": "90k–180k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/walmart-com/jobs/senior-manager-site-merchandising?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/thedrivingdesk/jobs/remote-cdl-truck-driver-recruiter",
-   "source": "himalayas",
-   "titre": "Remote CDL Truck Driver Recruiter",
-   "entreprise": "Thedrivingdesk",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "contrat",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Human Resources"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/thedrivingdesk/jobs/remote-cdl-truck-driver-recruiter?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/improvado/jobs/ai-product-builder-9581447317",
-   "source": "himalayas",
-   "titre": "AI Product Builder",
-   "entreprise": "Improvado",
-   "lieu": "Argentina",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/improvado/jobs/ai-product-builder-9581447317?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
    "techs": [
     "Python"
    ],
-   "id": "himalayas-https://himalayas.app/companies/turner-townsend/jobs/cost-manager-commercial-real-estate-construction",
-   "source": "himalayas",
-   "titre": "Cost Manager - Commercial Real Estate Construction",
-   "entreprise": "Turner & Townsend",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "120k–150k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/turner-townsend/jobs/cost-manager-commercial-real-estate-construction?utm_source=api"
-  },
-  {
-   "techs": [
-    "Kubernetes",
-    "AWS"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/twilio/jobs/software-engineer-l3-5275620621",
-   "source": "himalayas",
-   "titre": "Software Engineer (L3)",
-   "entreprise": "Twilio",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "145k–213k USD /an",
-   "tags": [
-    "Developer",
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/twilio/jobs/software-engineer-l3-5275620621?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "JavaScript"
-   ],
-   "horsTeletravail": true,
-   "experience": 4,
-   "id": "himalayas-https://himalayas.app/companies/samsara/jobs/senior-sales-engineer-france",
-   "source": "himalayas",
-   "titre": "Senior Sales Engineer, France",
-   "entreprise": "Samsara",
-   "lieu": "France",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales",
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/samsara/jobs/senior-sales-engineer-france?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/network-connex/jobs/project-controls-specialist-ii",
-   "source": "himalayas",
-   "titre": "Project Controls Specialist II",
-   "entreprise": "Network Connex",
-   "lieu": "United States",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer",
+   "source": "wwr",
+   "titre": "Enterprise Security Engineer",
+   "entreprise": "TRM Labs",
+   "lieu": "USA Only",
    "zone": "autre",
    "type": "temps-plein",
    "categorie": "dev",
-   "salaire": "75k–95k USD /an",
+   "salaire": null,
    "tags": [
-    "Operations"
+    "DevOps and Sysadmin"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/network-connex/jobs/project-controls-specialist-ii?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/jobs-for-planet/jobs/sales-account-executive-etrm-dach",
-   "source": "himalayas",
-   "titre": "Sales Account Executive -ETRM DACH",
-   "entreprise": "Jobs For Planet",
-   "lieu": "Germany",
-   "zone": "europe",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection",
+   "source": "wwr",
+   "titre": "Senior Network Engineer - Peering & Interconnection",
+   "entreprise": "Vultr",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "Full-Stack Programming"
+   ],
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia",
+   "source": "wwr",
+   "titre": "Customer Success Manager - Digital- BRASILIA",
+   "entreprise": "Salesforce",
+   "lieu": "Latin America Only",
+   "zone": "autre",
    "type": "temps-plein",
    "categorie": "ventes",
    "salaire": null,
    "tags": [
-    "Sales"
+    "Customer Support"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/jobs-for-planet/jobs/sales-account-executive-etrm-dach?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/ilic-office-dienstleistungen/jobs/assistenz-fur-buromanagement-organisation-m-w-d",
-   "source": "himalayas",
-   "titre": "Assistenz für Büromanagement / Organisation (m/w/d)",
-   "entreprise": "Ilic - Office Dienstleistungen",
-   "lieu": "Germany",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "finance",
-   "salaire": "530–4k EUR /mois",
-   "tags": [
-    "Human Resources"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ilic-office-dienstleistungen/jobs/assistenz-fur-buromanagement-organisation-m-w-d?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/netease-games/jobs/marketing-campaign-ip-branding",
-   "source": "himalayas",
-   "titre": "Marketing Campaign (IP/Branding)",
-   "entreprise": "NetEase Games",
-   "lieu": "United Kingdom",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Marketing"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/netease-games/jobs/marketing-campaign-ip-branding?utm_source=api"
-  },
-  {
-   "techs": [
-    "JavaScript",
-    "React"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/treehouse-strategy-and-communications/jobs/web-design-intern",
-   "source": "himalayas",
-   "titre": "Web design intern",
-   "entreprise": "Treehouse Strategy and Communications",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "stage",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/treehouse-strategy-and-communications/jobs/web-design-intern?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "Odoo",
-    "SQL"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/cube48-ag/jobs/senior-odoo-erp-functional-consultant-m-w-d",
-   "source": "himalayas",
-   "titre": "Senior Odoo ERP Functional Consultant (m/w/d)",
-   "entreprise": "cube48 AG",
-   "lieu": "Germany",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Developer",
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/cube48-ag/jobs/senior-odoo-erp-functional-consultant-m-w-d?utm_source=api"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/european-dynamics/jobs/junior-qa-engineer",
-   "source": "himalayas",
-   "titre": "Junior QA Engineer",
-   "entreprise": "EUROPEAN DYNAMICS",
-   "lieu": "Greece",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/european-dynamics/jobs/junior-qa-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/oddin/jobs/junior-esims-trader-cz",
-   "source": "himalayas",
-   "titre": "Junior Esims Trader - CZ",
-   "entreprise": "Oddin",
-   "lieu": "Czechia",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/oddin/jobs/junior-esims-trader-cz?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/her-campus-media/jobs/her-campus-campus-influencer-marketing-inter-fall-2025",
-   "source": "himalayas",
-   "titre": "Her Campus, Campus & Influencer Marketing Inter - Fall 2025",
-   "entreprise": "Her Campus Media",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "stage",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Marketing"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/her-campus-media/jobs/her-campus-campus-influencer-marketing-inter-fall-2025?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/clear-demand/jobs/associate-account-executive",
-   "source": "himalayas",
-   "titre": "Associate Account Executive",
-   "entreprise": "Clear Demand",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "70k–100k USD /an",
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/clear-demand/jobs/associate-account-executive?utm_source=api"
-  },
-  {
-   "techs": [
-    "AWS",
-    "Azure",
-    "GCP"
-   ],
    "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/geha-health/jobs/sr-ai-solution-architect-1632090698",
-   "source": "himalayas",
-   "titre": "Sr AI Solution Architect",
-   "entreprise": "GEHA Health",
-   "lieu": "United States",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant",
+   "source": "wwr",
+   "titre": "Senior Accountant",
+   "entreprise": "SailPoint",
+   "lieu": "North America Only",
    "zone": "autre",
    "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "150k–189k USD /an",
+   "categorie": "support",
+   "salaire": null,
    "tags": [
-    "Developer"
+    "Customer Support"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/geha-health/jobs/sr-ai-solution-architect-1632090698?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
-   "techs": [
-    "Java",
-    "Django",
-    "React",
-    "PostgreSQL"
-   ],
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/indeed-jobs/jobs/software-engineer-iii",
-   "source": "himalayas",
-   "titre": "Software Engineer III",
-   "entreprise": "Indeed",
-   "lieu": "Mexico",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "817k–1225k MXN /an",
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/indeed-jobs/jobs/software-engineer-iii?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "Docker"
-   ],
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/cambium-learning-group/jobs/senior-data-scientist-i",
-   "source": "himalayas",
-   "titre": "Senior Data Scientist I",
-   "entreprise": "Cambium Learning Group",
-   "lieu": "United States",
+   "id": "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-ai-technical-escalation-manager",
+   "source": "wwr",
+   "titre": "AI Technical Escalation Manager",
+   "entreprise": "Thomson Reuters",
+   "lieu": "USA Only",
    "zone": "autre",
    "type": "temps-plein",
    "categorie": "data",
    "salaire": null,
    "tags": [
-    "Data Science"
+    "Customer Support"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/cambium-learning-group/jobs/senior-data-scientist-i?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-technical-escalation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
-   "techs": [
-    "Docker",
-    "Kubernetes",
-    "AWS"
-   ],
-   "experience": 3,
-   "id": "himalayas-https://himalayas.app/companies/ancestry-com/jobs/manager-incident-response",
-   "source": "himalayas",
-   "titre": "Manager, Incident Response",
-   "entreprise": "Ancestry",
-   "lieu": "United States",
+   "experience": 5,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift",
+   "source": "wwr",
+   "titre": "Network Engineer II - IN (IND - 3rd Shift)",
+   "entreprise": "Rackspace",
+   "lieu": "Asia Only",
    "zone": "autre",
    "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "132k–166k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/ancestry-com/jobs/manager-incident-response?utm_source=api"
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "Customer Support"
+   ],
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
    "techs": [
     "Python"
    ],
-   "experience": 8,
-   "id": "himalayas-https://himalayas.app/companies/nvidia/jobs/relational-foundation-model-engineer-modern-data-stack",
-   "source": "himalayas",
-   "titre": "Relational Foundation Model Engineer, Modern Data Stack",
-   "entreprise": "NVIDIA",
-   "lieu": "France, Germany",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": "94k–246k EUR /an",
-   "tags": [
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/nvidia/jobs/relational-foundation-model-engineer-modern-data-stack?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/optivate/jobs/implementation-specialist-clinical-applications",
-   "source": "himalayas",
-   "titre": "Implementation Specialist, Clinical Applications",
-   "entreprise": "Optivate",
-   "lieu": "United States",
+   "experience": 3,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus",
+   "source": "wwr",
+   "titre": "Associate OT Security Analyst (AUS)",
+   "entreprise": "Dragos",
+   "lieu": "Oceania Only",
    "zone": "autre",
    "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "50k–55k USD /an",
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/optivate/jobs/implementation-specialist-clinical-applications?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/snapscale/jobs/dental-virtual-assistant-us-dental-orthodontic-office-experience-remote-or-on",
-   "source": "himalayas",
-   "titre": "Dental Virtual Assistant – US Dental/Orthodontic Office Experience (Remote or On",
-   "entreprise": "Snapscale",
-   "lieu": "Philippines",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
+   "categorie": "dev",
    "salaire": null,
    "tags": [
-    "Healthcare",
-    "Human Resources"
+    "Full-Stack Programming"
    ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/snapscale/jobs/dental-virtual-assistant-us-dental-orthodontic-office-experience-remote-or-on?utm_source=api"
+   "date": "2026-12-14",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/dragos-associate-ot-security-analyst-aus?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   {
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/canadian-solar-emea-gmbh/jobs/sales-operations-associate-energy-storage-europe-m-f-d",
-   "source": "himalayas",
-   "titre": "Sales Operations Associate, Energy Storage, Europe (m/f/d)",
-   "entreprise": "Canadian Solar EMEA GmbH",
-   "lieu": "Germany, Italy",
-   "zone": "europe",
+   "id": "remoteok-1138908",
+   "source": "remoteok",
+   "titre": "Regional Sales Director - Commercial, New York",
+   "entreprise": "ClickHouse",
+   "lieu": "US Only",
+   "zone": "autre",
    "type": "temps-plein",
    "categorie": "ventes",
-   "salaire": null,
+   "salaire": "290k–330k USD /an",
    "tags": [
-    "Sales"
+    "sales"
    ],
    "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/canadian-solar-emea-gmbh/jobs/sales-operations-associate-energy-storage-europe-m-f-d?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/nova-401-k-associates/jobs/client-relationship-manager",
-   "source": "himalayas",
-   "titre": "Client Relationship Manager",
-   "entreprise": "Nova 401(k) Associates",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": "70k–95k USD /an",
-   "tags": [],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/nova-401-k-associates/jobs/client-relationship-manager?utm_source=api"
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908"
   },
   {
    "techs": [
-    "Java",
+    "Ruby",
+    "Kubernetes"
+   ],
+   "id": "remoteok-1138907",
+   "source": "remoteok",
+   "titre": "Staff Backend Engineer, Unified Search and Query API",
+   "entreprise": "GitLab",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "programming"
+   ],
+   "date": "2026-12-13",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907"
+  },
+  {
+   "techs": [
+    "TypeScript",
+    "Ruby"
+   ],
+   "id": "remoteok-1138905",
+   "source": "remoteok",
+   "titre": "Senior Backend Engineer, GitLab Orbit",
+   "entreprise": "GitLab",
+   "lieu": "UK Only",
+   "zone": "europe",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "programming"
+   ],
+   "date": "2026-12-13",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905"
+  },
+  {
+   "techs": [
     "Python",
-    "SQL",
     "AWS",
     "GCP"
    ],
-   "experience": 4,
-   "id": "himalayas-https://himalayas.app/companies/matrix-global/jobs/product-support-engineer",
-   "source": "himalayas",
-   "titre": "Product Support Engineer",
-   "entreprise": "Matrix Global",
-   "lieu": "United Kingdom",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/matrix-global/jobs/product-support-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/premium-linguistic-services/jobs/hebrew-freelance-interpreter-remote",
-   "source": "himalayas",
-   "titre": "Hebrew Freelance Interpreter-Remote",
-   "entreprise": "Premium Linguistic Services",
-   "lieu": "United Kingdom",
-   "zone": "europe",
-   "type": "contrat",
-   "categorie": "marketing",
-   "salaire": "13–20 GBP /h",
-   "tags": [
-    "Content Creator"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/premium-linguistic-services/jobs/hebrew-freelance-interpreter-remote?utm_source=api"
-  },
-  {
    "experience": 6,
-   "id": "himalayas-https://himalayas.app/companies/cardinal-health/jobs/manager-strategic-sourcing-medical-national-brands",
-   "source": "himalayas",
-   "titre": "Manager, Strategic Sourcing Medical National Brands",
-   "entreprise": "Cardinal Health",
-   "lieu": "United States",
+   "id": "remoteok-1138904",
+   "source": "remoteok",
+   "titre": "Senior IT Systems Engineer",
+   "entreprise": "Pantheon Systems, Inc",
+   "lieu": "Canada Only",
    "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": "107k–137k USD /an",
-   "tags": [
-    "Logistics"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/cardinal-health/jobs/manager-strategic-sourcing-medical-national-brands?utm_source=api"
-  },
-  {
-   "techs": [
-    "Go",
-    "Kubernetes",
-    "AWS",
-    "GCP"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/xsolla/jobs/staff-software-engineer-identity-access-control",
-   "source": "himalayas",
-   "titre": "Staff Software Engineer (Identity & Access Control)",
-   "entreprise": "Xsolla",
-   "lieu": "Serbia",
-   "zone": "europe",
    "type": "temps-plein",
    "categorie": "dev",
    "salaire": null,
    "tags": [
-    "Developer"
+    "programming"
    ],
    "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/xsolla/jobs/staff-software-engineer-identity-access-control?utm_source=api"
-  },
-  {
-   "experience": 9,
-   "id": "himalayas-https://himalayas.app/companies/danaher/jobs/global-inventory-governance-lead",
-   "source": "himalayas",
-   "titre": "Global Inventory Governance Lead",
-   "entreprise": "Danaher",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": "120k–130k USD /an",
-   "tags": [
-    "Operations"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/danaher/jobs/global-inventory-governance-lead?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/xpert-development/jobs/remote-communication-representative-no-coding-or-degree-required",
-   "source": "himalayas",
-   "titre": "Remote Communication Representative — No Coding or Degree Required",
-   "entreprise": "Xpert Development",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-partiel",
-   "categorie": "support",
-   "salaire": "20–50 USD /h",
-   "tags": [
-    "Customer Service",
-    "Human Resources"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/xpert-development/jobs/remote-communication-representative-no-coding-or-degree-required?utm_source=api"
-  },
-  {
-   "experience": 5,
-   "id": "himalayas-https://himalayas.app/companies/us-committee-for-refugees-and-immigrants/jobs/quality-assurance-manager-urm",
-   "source": "himalayas",
-   "titre": "Quality Assurance Manager-URM",
-   "entreprise": "US Committee for Refugees and Immigrants",
-   "lieu": "United States",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "80k–90k USD /an",
-   "tags": [
-    "Developer",
-    "Legal"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/us-committee-for-refugees-and-immigrants/jobs/quality-assurance-manager-urm?utm_source=api"
-  },
-  {
-   "techs": [
-    ".NET",
-    "Java",
-    "Python",
-    "React",
-    "AWS",
-    "Azure",
-    "GCP"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/devoteam/jobs/creative-tech-solution-architect",
-   "source": "himalayas",
-   "titre": "Creative Tech | Solution Architect",
-   "entreprise": "Devoteam",
-   "lieu": "Portugal",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/devoteam/jobs/creative-tech-solution-architect?utm_source=api"
-  },
-  {
-   "techs": [
-    "React",
-    "Node.js"
-   ],
-   "experience": 2,
-   "id": "himalayas-https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884",
-   "source": "himalayas",
-   "titre": "Customer Support Specialist - Fully Remote",
-   "entreprise": "Mercor",
-   "lieu": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "zone": "afrique",
-   "type": "contrat",
-   "categorie": "support",
-   "salaire": "40k–50k USD /an",
-   "tags": [
-    "Customer Service",
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote-4434392884?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/id-consulting/jobs/mitarbeiter-in-fur-digitales-qualitatsmanagement",
-   "source": "himalayas",
-   "titre": "Mitarbeiter*in für digitales Qualitätsmanagement",
-   "entreprise": "ID consulting",
-   "lieu": "Germany",
-   "zone": "europe",
-   "type": "temps-partiel",
-   "categorie": "dev",
-   "salaire": "603 EUR /mois",
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/id-consulting/jobs/mitarbeiter-in-fur-digitales-qualitatsmanagement?utm_source=api"
-  },
-  {
-   "techs": [
-    "Python",
-    "Docker"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision",
-   "source": "himalayas",
-   "titre": "Junior Lead ML Engineer - Computer Vision",
-   "entreprise": "Benchmark Construction Technology Corp",
-   "lieu": "India",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Data Science"
-   ],
-   "date": "2026-12-13",
-   "expire": "2027-02-11",
-   "url": "https://himalayas.app/companies/benchmark-construction-technology-corp/jobs/junior-lead-ml-engineer-computer-vision?utm_source=api"
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904"
   },
   {
    "id": "jobicy-161694",
@@ -2338,24 +627,6 @@
    "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
-   "experience": 1,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/town-country-dist-inc-office-assistant",
-   "source": "wwr",
-   "titre": "office assistant",
-   "entreprise": "Town & Country Dist., Inc.",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-13",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/town-country-dist-inc-office-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-  },
-  {
    "techs": [
     "Kubernetes",
     "AWS"
@@ -2398,65 +669,6 @@
    "date": "2026-12-13",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "horsTeletravail": true,
-   "experience": 3,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-public-sector",
-   "source": "wwr",
-   "titre": "Enterprise Customer Success Manager - Public Sector",
-   "entreprise": "Samsara",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-13",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
-  {
-   "horsTeletravail": true,
-   "experience": 6,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii",
-   "source": "wwr",
-   "titre": "Enterprise Customer Success Manager II",
-   "entreprise": "Samsara",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-13",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-senior-compensation-analyst-1",
-   "source": "wwr",
-   "titre": "Senior Compensation Analyst",
-   "entreprise": "Tailscale",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Full-Stack Programming"
-   ],
-   "date": "2026-12-13",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-compensation-analyst-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/coinbase-senior-engineering-manager-ai-foundations",
@@ -2604,29 +816,6 @@
   },
   {
    "techs": [
-    "Java",
-    "Kubernetes",
-    "AWS",
-    "GCP"
-   ],
-   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment",
-   "source": "wwr",
-   "titre": "Staff+ Software Engineer, Deployment",
-   "entreprise": "Anthropic",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "DevOps and Sysadmin"
-   ],
-   "date": "2026-12-13",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "techs": [
     "Ruby",
     "PostgreSQL"
    ],
@@ -2669,125 +858,6 @@
    "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   {
-   "experience": 2,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote",
-   "source": "wwr",
-   "titre": "Customer Service Agent - Fully Remote",
-   "entreprise": "Disabled Veteran Solutions",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-13",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
-  {
-   "experience": 1,
-   "id": "remoteok-1138901",
-   "source": "remoteok",
-   "titre": "Technical Account Manager - Trackman Range",
-   "entreprise": "Trackman A/S",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "exec"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901"
-  },
-  {
-   "id": "remoteok-1138900",
-   "source": "remoteok",
-   "titre": "Greater Chicago Sales Representative",
-   "entreprise": "Trackman A/S",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "marketing"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-greater-chicago-sales-representative-trackman-a-s-1138900"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "experience": 2,
-   "id": "remoteok-1138899",
-   "source": "remoteok",
-   "titre": "Fraud Intelligence Analyst, Healthcare",
-   "entreprise": "SentiLink",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "other"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "experience": 2,
-   "id": "remoteok-1138898",
-   "source": "remoteok",
-   "titre": "Fraud Intelligence Analyst, AML",
-   "entreprise": "SentiLink",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "other"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898"
-  },
-  {
-   "techs": [
-    "Python",
-    "SQL"
-   ],
-   "experience": 2,
-   "id": "remoteok-1138897",
-   "source": "remoteok",
-   "titre": "Fraud Intelligence Analyst, Public Sector",
-   "entreprise": "SentiLink",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "other"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897"
-  },
-  {
    "techs": [
     "Java"
    ],
@@ -2825,25 +895,6 @@
    "date": "2026-12-12",
    "expire": null,
    "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895"
-  },
-  {
-   "horsTeletravail": true,
-   "experience": 10,
-   "id": "remoteok-1138894",
-   "source": "remoteok",
-   "titre": "Principal Partner Manager - Channels (AMER GSI)",
-   "entreprise": "Datadog",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "sales"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894"
   },
   {
    "id": "remoteok-1138893",
@@ -2899,24 +950,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
   },
   {
-   "experience": 12,
-   "id": "remoteok-1138890",
-   "source": "remoteok",
-   "titre": "Senior Product Marketing Manager, Sports, Media & Entertainment",
-   "entreprise": "Qualtrics",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "marketing"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890"
-  },
-  {
    "id": "remoteok-1138889",
    "source": "remoteok",
    "titre": "Sr. Revenue Management Services Advisor",
@@ -2932,26 +965,6 @@
    "date": "2026-12-12",
    "expire": null,
    "url": "https://remoteOK.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "id": "remoteok-1138888",
-   "source": "remoteok",
-   "titre": "Temporary Power BI Specialist",
-   "entreprise": "LSA HR",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "other"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-temporary-power-bi-specialist-lsa-hr-1138888"
   },
   {
    "experience": 6,
@@ -2972,140 +985,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887"
   },
   {
-   "id": "remoteok-1138886",
-   "source": "remoteok",
-   "titre": "Member Support Specialist",
-   "entreprise": "Lyra Health",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "50k USD /an",
-   "tags": [
-    "customer support"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886"
-  },
-  {
-   "techs": [
-    "Java",
-    "Spring",
-    "TypeScript",
-    "React",
-    "React Native",
-    "SQL",
-    "PostgreSQL",
-    "Docker",
-    "Kubernetes",
-    "GCP"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/juakali/jobs/senior-devop-s-engineer",
-   "source": "himalayas",
-   "titre": "Senior DevOp's Engineer",
-   "entreprise": "Juakali",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Developer"
-   ],
-   "date": "2026-12-12",
-   "expire": "2027-02-10",
-   "url": "https://himalayas.app/companies/juakali/jobs/senior-devop-s-engineer?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/maliasili-initiatives/jobs/senior-manager-partner-funding-support",
-   "source": "himalayas",
-   "titre": "SENIOR MANAGER, PARTNER FUNDING SUPPORT",
-   "entreprise": "Maliasili Initiatives",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [],
-   "date": "2026-12-12",
-   "expire": "2027-02-10",
-   "url": "https://himalayas.app/companies/maliasili-initiatives/jobs/senior-manager-partner-funding-support?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/david-joseph-company/jobs/vp-strategic-partnerships-insurance-claims",
-   "source": "himalayas",
-   "titre": "VP, Strategic Partnerships (Insurance & Claims)",
-   "entreprise": "David Joseph & Company",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": "150k–175k USD /an",
-   "tags": [
-    "Sales"
-   ],
-   "date": "2026-12-12",
-   "expire": "2027-02-10",
-   "url": "https://himalayas.app/companies/david-joseph-company/jobs/vp-strategic-partnerships-insurance-claims?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/safetywing/jobs/partnerships-inbound-specialist",
-   "source": "himalayas",
-   "titre": "Partnerships Inbound Specialist",
-   "entreprise": "SafetyWing",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-partiel",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Marketing",
-    "Customer Service"
-   ],
-   "date": "2026-12-12",
-   "expire": "2027-02-10",
-   "url": "https://himalayas.app/companies/safetywing/jobs/partnerships-inbound-specialist?utm_source=api"
-  },
-  {
-   "techs": [
-    "React"
-   ],
-   "id": "himalayas-https://himalayas.app/companies/soupah/jobs/ui-ux-designer-wealth-dashboard",
-   "source": "himalayas",
-   "titre": "UI/UX Designer, wealth dashboard",
-   "entreprise": "Soupah",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "contrat",
-   "categorie": "design",
-   "salaire": "1k–2k GBP /mois",
-   "tags": [
-    "Design"
-   ],
-   "date": "2026-12-12",
-   "expire": "2027-01-10",
-   "url": "https://himalayas.app/companies/soupah/jobs/ui-ux-designer-wealth-dashboard?utm_source=api"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767",
-   "source": "himalayas",
-   "titre": "Founding GTM",
-   "entreprise": "Clera",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": "70k–120k USD /an",
-   "tags": [
-    "Management",
-    "Growth"
-   ],
-   "date": "2026-12-12",
-   "expire": "2027-02-10",
-   "url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api"
-  },
-  {
    "experience": 2,
    "id": "wwr-https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter",
    "source": "wwr",
@@ -3122,23 +1001,6 @@
    "date": "2026-12-12",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/globe-life-ail-division-remote-life-insurance-agent-mortgage-protection-advisor",
-   "source": "wwr",
-   "titre": "Remote Life Insurance Agent / Mortgage Protection Advisor",
-   "entreprise": "Globe Life AIL Division",
-   "lieu": "Canada Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/globe-life-ail-division-remote-life-insurance-agent-mortgage-protection-advisor?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
    "techs": [
@@ -3161,25 +1023,6 @@
    "date": "2026-12-12",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-quality-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "horsTeletravail": true,
-   "experience": 4,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1",
-   "source": "wwr",
-   "titre": "Enterprise Customer Success Manager",
-   "entreprise": "Samsara",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
    "techs": [
@@ -3205,44 +1048,6 @@
    "date": "2026-12-12",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
-  },
-  {
-   "experience": 4,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth",
-   "source": "wwr",
-   "titre": "Technical Success Manager, Growth",
-   "entreprise": "CircleCI",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth",
-   "source": "wwr",
-   "titre": "Product Designer, Growth",
-   "entreprise": "Anthropic",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [
-    "Design"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
   {
    "experience": 5,
@@ -3411,42 +1216,25 @@
    "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/zip-senior-solution-engineer-pre-sales",
+   "techs": [
+    "SQL",
+    "PostgreSQL"
+   ],
+   "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth",
    "source": "wwr",
-   "titre": "Senior Solution Engineer (Pre-Sales)",
-   "entreprise": "Zip",
-   "lieu": "Europe Only",
-   "zone": "europe",
+   "titre": "Product Manager, Growth",
+   "entreprise": "ClickHouse",
+   "lieu": "USA Only",
+   "zone": "autre",
    "type": "temps-plein",
-   "categorie": "ventes",
+   "categorie": "marketing",
    "salaire": null,
    "tags": [
     "Product"
    ],
    "date": "2026-12-12",
    "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/zip-senior-solution-engineer-pre-sales?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-  },
-  {
-   "techs": [
-    "Kubernetes",
-    "AWS"
-   ],
-   "id": "wwr-https://weworkremotely.com/remote-jobs/sentilink-director-of-infrastructure-sre",
-   "source": "wwr",
-   "titre": "Director of Infrastructure & SRE",
-   "entreprise": "SentiLink",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "DevOps and Sysadmin"
-   ],
-   "date": "2026-12-12",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/sentilink-director-of-infrastructure-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+   "url": "https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
    "experience": 6,
@@ -3924,41 +1712,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858"
   },
   {
-   "experience": 10,
-   "id": "remoteok-1138857",
-   "source": "remoteok",
-   "titre": "Senior Creative Director",
-   "entreprise": "Vonage",
-   "lieu": "Europe",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [
-    "marketing"
-   ],
-   "date": "2026-12-11",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857"
-  },
-  {
-   "id": "himalayas-https://himalayas.app/companies/safetywing/jobs/marketing-copywriter",
-   "source": "himalayas",
-   "titre": "Marketing Copywriter",
-   "entreprise": "SafetyWing",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Content Creator"
-   ],
-   "date": "2026-12-11",
-   "expire": "2027-02-09",
-   "url": "https://himalayas.app/companies/safetywing/jobs/marketing-copywriter?utm_source=api"
-  },
-  {
    "techs": [
     "PostgreSQL",
     "Supabase"
@@ -4210,6 +1963,30 @@
   },
   {
    "techs": [
+    "Python",
+    "TypeScript",
+    "Kubernetes",
+    "AWS",
+    "GCP"
+   ],
+   "id": "wwr-https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote",
+   "source": "wwr",
+   "titre": "AI Staff Application Security Engineer | UK | Remote",
+   "entreprise": "Grafana Labs",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "data",
+   "salaire": null,
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "date": "2026-12-11",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  {
+   "techs": [
     "Ruby"
    ],
    "experience": 7,
@@ -4228,6 +2005,24 @@
    "date": "2026-12-11",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  {
+   "experience": 5,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager",
+   "source": "wwr",
+   "titre": "Sales Enablement Manager",
+   "entreprise": "Coinbase",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Product"
+   ],
+   "date": "2026-12-11",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
    "experience": 5,
@@ -4273,6 +2068,23 @@
    "date": "2026-12-11",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report",
+   "source": "wwr",
+   "titre": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+   "entreprise": "Reddit",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Product"
+   ],
+   "date": "2026-12-11",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
    "experience": 5,
@@ -4764,23 +2576,6 @@
    "date": "2026-12-10",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-backend-product-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion",
-   "source": "wwr",
-   "titre": "Staff Software Engineer, App Promotion",
-   "entreprise": "Pinterest",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Back-End Programming"
-   ],
-   "date": "2026-12-10",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-software-engineer-app-promotion?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia",
@@ -5482,6 +3277,27 @@
    "url": "https://weworkremotely.com/remote-jobs/the-judge-group-seasonal-tax-reviewer-signer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
+   "techs": [
+    "Spring"
+   ],
+   "experience": 3,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/visualutions-inc-credit-balance-analyst-100-work-from-home",
+   "source": "wwr",
+   "titre": "Credit Balance Analyst (100% Work from Home)",
+   "entreprise": "Visualutions, Inc.",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-09",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/visualutions-inc-credit-balance-analyst-100-work-from-home?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote",
    "source": "wwr",
    "titre": "Senior Title Processor - Remote",
@@ -5548,6 +3364,23 @@
    "date": "2026-12-09",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/winner-circle-capitol-group-inc-remote-tax-preparer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
+   "source": "wwr",
+   "titre": "Technical Program Manager - Business Systems",
+   "entreprise": "JetBrains",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "Back-End Programming"
+   ],
+   "date": "2026-12-09",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
   },
   {
    "techs": [
@@ -5776,6 +3609,119 @@
    "url": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770"
   },
   {
+   "id": "remoteok-1138769",
+   "source": "remoteok",
+   "titre": "Content Operations - Audiobooks",
+   "entreprise": "ElevenLabs",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "marketing",
+   "salaire": null,
+   "tags": [
+    "marketing"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769"
+  },
+  {
+   "experience": 5,
+   "id": "remoteok-1138768",
+   "source": "remoteok",
+   "titre": "Marketing Demand Generation Manager, Europe",
+   "entreprise": "Loadsmart",
+   "lieu": "UK Only",
+   "zone": "europe",
+   "type": "temps-plein",
+   "categorie": "marketing",
+   "salaire": null,
+   "tags": [
+    "marketing"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-europe-loadsmart-1138768"
+  },
+  {
+   "experience": 3,
+   "id": "remoteok-1138767",
+   "source": "remoteok",
+   "titre": "Product Manager, Healthcare Platforms & Integrations",
+   "entreprise": "Experian",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": "93k–160k USD /an",
+   "tags": [
+    "product"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-product-manager-healthcare-platforms-integrations-experian-1138767"
+  },
+  {
+   "experience": 8,
+   "id": "remoteok-1138766",
+   "source": "remoteok",
+   "titre": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+   "entreprise": "M-Files",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "autres",
+   "salaire": null,
+   "tags": [
+    "other"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766"
+  },
+  {
+   "techs": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "experience": 8,
+   "id": "remoteok-1138762",
+   "source": "remoteok",
+   "titre": "Platform Software Engineer - Staff/Principal",
+   "entreprise": "Seeq",
+   "lieu": "Canada Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "programming"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762"
+  },
+  {
+   "id": "remoteok-1138761",
+   "source": "remoteok",
+   "titre": "Sales Executive",
+   "entreprise": "Valsoft Corporation",
+   "lieu": "Canada Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "sales"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sales-executive-valsoft-corporation-1138761"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/acera-defi-trader",
    "source": "wwr",
    "titre": "DeFi Trader",
@@ -5881,6 +3827,27 @@
   },
   {
    "techs": [
+    "Spring"
+   ],
+   "experience": 8,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
+   "source": "wwr",
+   "titre": "Staff Motion Designer, Design Innovation",
+   "entreprise": "Pinterest",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "design",
+   "salaire": null,
+   "tags": [
+    "Design"
+   ],
+   "date": "2026-12-08",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
+  },
+  {
+   "techs": [
     "Azure"
    ],
    "experience": 6,
@@ -5903,143 +3870,6 @@
    "date": "2026-12-07",
    "expire": null,
    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
-  },
-  {
-   "techs": [
-    "Python",
-    "TypeScript",
-    "PostgreSQL",
-    "Supabase"
-   ],
-   "id": "jobicy-159382",
-   "source": "jobicy",
-   "titre": "Head of AI Native Operations",
-   "entreprise": "Supabase",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Product & Operations"
-   ],
-   "date": "2026-12-07",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/159382-head-of-ai-native-operations"
-  },
-  {
-   "techs": [
-    "PostgreSQL",
-    "AWS",
-    "Supabase"
-   ],
-   "id": "jobicy-159377",
-   "source": "jobicy",
-   "titre": "AWS Partner Marketing Manager",
-   "entreprise": "Supabase",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Marketing & Sales"
-   ],
-   "date": "2026-12-07",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/159377-aws-partner-marketing-manager"
-  },
-  {
-   "techs": [
-    "Python",
-    "PostgreSQL",
-    "Supabase"
-   ],
-   "id": "jobicy-159374",
-   "source": "jobicy",
-   "titre": "SDK Engineer - Python",
-   "entreprise": "Supabase",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Software Engineering"
-   ],
-   "date": "2026-12-07",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/159374-sdk-engineer-python"
-  },
-  {
-   "techs": [
-    "PostgreSQL",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Supabase"
-   ],
-   "experience": 5,
-   "id": "jobicy-159366",
-   "source": "jobicy",
-   "titre": "Platform Engineer, Edge & Networking",
-   "entreprise": "Supabase",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "DevOps & Infrastructure"
-   ],
-   "date": "2026-12-07",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking"
-  },
-  {
-   "techs": [
-    "Python",
-    "PostgreSQL",
-    "AWS",
-    "GCP",
-    "Supabase"
-   ],
-   "id": "jobicy-159370",
-   "source": "jobicy",
-   "titre": "FinOps Engineer",
-   "entreprise": "Supabase",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "DevOps & Infrastructure"
-   ],
-   "date": "2026-12-07",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/159370-finops-engineer"
-  },
-  {
-   "techs": [
-    "PostgreSQL",
-    "Supabase"
-   ],
-   "id": "jobicy-159353",
-   "source": "jobicy",
-   "titre": "Senior Developer Relations, Twitter Brand Rep",
-   "entreprise": "Supabase",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Marketing & Sales"
-   ],
-   "date": "2026-12-07",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/159353-senior-developer-relations-twitter-brand-rep"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped",
@@ -6223,23 +4053,6 @@
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306"
   },
   {
-   "id": "himalayas-https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands",
-   "source": "himalayas",
-   "titre": "Fan Chat Specialist — Creator Subscription Platforms (18+)",
-   "entreprise": "VBuzz Marketing",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": "1k–5k USD /mois",
-   "tags": [
-    "Customer Service"
-   ],
-   "date": "2026-12-01",
-   "expire": "2026-12-24",
-   "url": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/contra-copy-writer",
    "source": "wwr",
    "titre": "Copy Writer",
@@ -6338,6 +4151,23 @@
    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
   },
   {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/quickmail-growth-marketer",
+   "source": "wwr",
+   "titre": "Growth Marketer",
+   "entreprise": "QuickMail",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Sales and Marketing"
+   ],
+   "date": "2026-11-29",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/quickmail-growth-marketer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+  },
+  {
    "experience": 3,
    "id": "remotive-2091212",
    "source": "remotive",
@@ -6358,24 +4188,6 @@
    "date": "2026-11-25",
    "expire": null,
    "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212"
-  },
-  {
-   "experience": 10,
-   "id": "himalayas-https://himalayas.app/companies/the-implant-engine/jobs/growth-director-performance-marketing",
-   "source": "himalayas",
-   "titre": "Growth Director Performance Marketing",
-   "entreprise": "The Implant Engine",
-   "lieu": "Worldwide",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Growth"
-   ],
-   "date": "2026-11-25",
-   "expire": "2026-12-25",
-   "url": "https://himalayas.app/companies/the-implant-engine/jobs/growth-director-performance-marketing?utm_source=api"
   },
   {
    "experience": 4,
@@ -6551,24 +4363,6 @@
    "date": "2026-11-18",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
-  },
-  {
-   "experience": 5,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending",
-   "source": "wwr",
-   "titre": "Product Quality Manager, Unsecured Lending",
-   "entreprise": "Upstart",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-11-17",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
    "techs": [
