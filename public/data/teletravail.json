@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-27T11:31:34.108Z",
+ "majLe": "2026-12-28T13:49:08.113Z",
  "sources": {
   "remotive": {
    "nom": "Remotive",
@@ -23,6 +23,95 @@
   }
  },
  "offres": [
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
+   "source": "wwr",
+   "titre": "Marketing Partner – Facebook & Google Ads",
+   "entreprise": "SerpNames.com",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Sales and Marketing"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/driversnote-customer-success-manager-apac",
+   "source": "wwr",
+   "titre": "Customer Success Manager, APAC",
+   "entreprise": "Driversnote",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "All Other Remote"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/driversnote-customer-success-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/stellar-customer-success-manager",
+   "source": "wwr",
+   "titre": "Customer Success Manager",
+   "entreprise": "Stellar",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "Customer Support"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/stellar-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist",
+   "source": "wwr",
+   "titre": "Remote Event Operations Specialist",
+   "entreprise": "LC GROUP",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "Customer Support"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  {
+   "id": "remoteok-1139538",
+   "source": "remoteok",
+   "titre": "Content Orchestrator",
+   "entreprise": "Mission Inbox",
+   "lieu": null,
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": "24k USD /an",
+   "tags": [
+    "design",
+    "saas",
+    "customer support",
+    "marketing",
+    "speech"
+   ],
+   "date": "2026-12-27",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538"
+  },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote",
    "source": "wwr",
@@ -213,40 +302,6 @@
    "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i",
-   "source": "wwr",
-   "titre": "RCM Specialist I",
-   "entreprise": "Heritage Behavioral Health Center",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-26",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter",
-   "source": "wwr",
-   "titre": "Sr Underwriter",
-   "entreprise": "Priority Technology Holdings, LLC",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "redaction",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-26",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
-  },
-  {
    "techs": [
     "SQL"
    ],
@@ -266,24 +321,6 @@
    "date": "2026-12-26",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
-  {
-   "experience": 2,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/superior-choice-credit-union-commercial-credit-analyst",
-   "source": "wwr",
-   "titre": "Commercial Credit Analyst",
-   "entreprise": "Superior Choice Credit Union",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-26",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/superior-choice-credit-union-commercial-credit-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
    "techs": [
@@ -307,24 +344,6 @@
    "date": "2026-12-26",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
-  {
-   "experience": 5,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities",
-   "source": "wwr",
-   "titre": "Mortgage Underwriter - Future Opportunities",
-   "entreprise": "Acrisure Mortgage LLC",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "redaction",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-26",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
    "techs": [
@@ -1220,24 +1239,6 @@
    "date": "2026-12-24",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "experience": 4,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate",
-   "source": "wwr",
-   "titre": "Sr Regulatory Associate",
-   "entreprise": "Syneos Health",
-   "lieu": "Asia Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-24",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/syneos-health-sr-regulatory-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
    "experience": 2,
@@ -2637,27 +2638,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-asg-1139388"
   },
   {
-   "id": "remoteok-1139387",
-   "source": "remoteok",
-   "titre": "Senior UX Researcher",
-   "entreprise": "Blink UX",
-   "lieu": "All Locations",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [
-    "design",
-    "amazon",
-    "embedded",
-    "consulting",
-    "customer support"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387"
-  },
-  {
    "techs": [
     "Kubernetes"
    ],
@@ -2946,77 +2926,6 @@
    "url": "https://weworkremotely.com/remote-jobs/wilson-language-training-professional-learning-instructional-designer-spanish-literacy-curriculum-contractor-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
   {
-   "experience": 10,
-   "id": "jobicy-151032",
-   "source": "jobicy",
-   "titre": "Account Director",
-   "entreprise": "Superside",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "contrat",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support & Success"
-   ],
-   "date": "2026-12-21",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/151032-account-director"
-  },
-  {
-   "experience": 4,
-   "id": "jobicy-153612",
-   "source": "jobicy",
-   "titre": "Conceptual Copywriter",
-   "entreprise": "Superside",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "contrat",
-   "categorie": "marketing",
-   "salaire": null,
-   "tags": [
-    "Content & Editorial"
-   ],
-   "date": "2026-12-21",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/153612-conceptual-copywriter"
-  },
-  {
-   "experience": 5,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter",
-   "source": "wwr",
-   "titre": "Senior Technical Recruiter",
-   "entreprise": "MailerLite",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "All Other Remote"
-   ],
-   "date": "2026-12-21",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/mailerlite-senior-technical-recruiter?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-  },
-  {
-   "id": "jobicy-170195",
-   "source": "jobicy",
-   "titre": "Senior Engineering Manager",
-   "entreprise": "FirstPrinciples",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Software Engineering"
-   ],
-   "date": "2026-12-20",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4"
-  },
-  {
    "techs": [
     ".NET",
     "TypeScript",
@@ -3217,24 +3126,6 @@
    "date": "2026-12-15",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-  },
-  {
-   "experience": 2,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1",
-   "source": "wwr",
-   "titre": "Enterprise Account Executive",
-   "entreprise": "C4Media Inc.",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales and Marketing"
-   ],
-   "date": "2026-12-15",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
   },
   {
    "techs": [
@@ -3604,6 +3495,74 @@
    "date": "2026-12-10",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required",
+   "source": "wwr",
+   "titre": "Mortgage Originator NO EXPERIENCE REQUIRED",
+   "entreprise": "Commercial Realty",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-09",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
+   "source": "wwr",
+   "titre": "Mortgage Loan Originators",
+   "entreprise": "Standard Mortgage Group LLC",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-09",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote",
+   "source": "wwr",
+   "titre": "Senior Title Processor - Remote",
+   "entreprise": "Local Maryland Title Company",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-09",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
+   "source": "wwr",
+   "titre": "Tax Preparation",
+   "entreprise": "TAMBRIDGE FINANCIAL GROUP LLC",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-09",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
@@ -4081,24 +4040,6 @@
    "date": "2026-10-29",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
-  },
-  {
-   "experience": 2,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
-   "source": "wwr",
-   "titre": "Customer Onboarding Specialist for Company Incorporations (Full Time)",
-   "entreprise": "Flag Theory",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-10-28",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   }
  ]
 }
