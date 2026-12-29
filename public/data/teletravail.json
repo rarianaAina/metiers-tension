@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-28T13:49:08.113Z",
+ "majLe": "2026-12-29T13:13:29.109Z",
  "sources": {
   "remotive": {
    "nom": "Remotive",
@@ -23,6 +23,123 @@
   }
  },
  "offres": [
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor",
+   "source": "wwr",
+   "titre": "Marketing Contractor",
+   "entreprise": "Lessonface, PBC",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "contrat",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Sales and Marketing"
+   ],
+   "date": "2026-12-29",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+  },
+  {
+   "experience": 17,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/elite-tax-solutions-tax-preparer",
+   "source": "wwr",
+   "titre": "Tax Preparer",
+   "entreprise": "Elite Tax Solutions",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-29",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/elite-tax-solutions-tax-preparer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst",
+   "source": "wwr",
+   "titre": "Help Desk Analyst",
+   "entreprise": "Diaconia LLC",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "Customer Support"
+   ],
+   "date": "2026-12-29",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  {
+   "techs": [
+    "C#",
+    "Java",
+    "Python",
+    "JavaScript",
+    "React",
+    "Docker",
+    "AWS"
+   ],
+   "horsTeletravail": true,
+   "experience": 15,
+   "id": "remoteok-1139541",
+   "source": "remoteok",
+   "titre": "Senior Director of Engineering, Security Solutions (AI-First)",
+   "entreprise": "PDI Technologies",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "data",
+   "salaire": null,
+   "tags": [
+    "programming"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
+  },
+  {
+   "horsTeletravail": true,
+   "experience": 2,
+   "id": "remoteok-1139540",
+   "source": "remoteok",
+   "titre": "Senior Technical Support Representative",
+   "entreprise": "Entrata",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "support",
+   "salaire": "36k–57k USD /an",
+   "tags": [
+    "customer support"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540"
+  },
+  {
+   "experience": 5,
+   "id": "remoteok-1139539",
+   "source": "remoteok",
+   "titre": "Senior Network Success Manager",
+   "entreprise": "Salsify",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "programming"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-network-success-manager-salsify-1139539"
+  },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
    "source": "wwr",
@@ -56,6 +173,159 @@
    "date": "2026-12-28",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/driversnote-customer-success-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/system-one-practice-group-administrator-hr-payroll-specialist-remote",
+   "source": "wwr",
+   "titre": "Practice Group Administrator / HR & Payroll Specialist ( Remote )",
+   "entreprise": "System One",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/system-one-practice-group-administrator-hr-payroll-specialist-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/tax-staffing-solutions-director-of-tax-provisions-fully-remote",
+   "source": "wwr",
+   "titre": "Director of Tax Provisions--Fully Remote",
+   "entreprise": "Tax Staffing Solutions",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/tax-staffing-solutions-director-of-tax-provisions-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "techs": [
+    "Java",
+    "PostgreSQL",
+    "MongoDB",
+    "Kubernetes",
+    "AWS"
+   ],
+   "id": "wwr-https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote",
+   "source": "wwr",
+   "titre": "Software QA / Test Automation Engineer - 2 positions - 100% remote",
+   "entreprise": "System One",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "Full-Stack Programming"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/james-nutt-farmers-insurance-commercial-insurance-specialist",
+   "source": "wwr",
+   "titre": "Commercial Insurance Specialist",
+   "entreprise": "James Nutt Farmers Insurance",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Management and Finance"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/james-nutt-farmers-insurance-commercial-insurance-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "techs": [
+    "SQL"
+   ],
+   "experience": 10,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/system-one-senior-mainframe-assembler-programmer",
+   "source": "wwr",
+   "titre": "Senior Mainframe Assembler/Programmer",
+   "entreprise": "System One",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "Full-Stack Programming"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/system-one-senior-mainframe-assembler-programmer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+  },
+  {
+   "experience": 4,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure",
+   "source": "wwr",
+   "titre": "Engineering Manager – EDA Infrastructure",
+   "entreprise": "NVIDIA",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-engineering-manager-eda-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  {
+   "experience": 7,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote",
+   "source": "wwr",
+   "titre": "Sr. Data Governance Product Manager (Remote)",
+   "entreprise": "CrowdStrike",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "data",
+   "salaire": null,
+   "tags": [
+    "Product"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+  },
+  {
+   "techs": [
+    "Kubernetes"
+   ],
+   "experience": 7,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager",
+   "source": "wwr",
+   "titre": "Sales Account Manager",
+   "entreprise": "Red Hat",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "date": "2026-12-28",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/stellar-customer-success-manager",
@@ -300,50 +570,6 @@
    "date": "2026-12-26",
    "expire": null,
    "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2"
-  },
-  {
-   "techs": [
-    "SQL"
-   ],
-   "experience": 5,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588",
-   "source": "wwr",
-   "titre": "A725-PeopleSoft Developer (100% Remote, EST Hours) - Job ID: 7588",
-   "entreprise": "Focused HR Solutions",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Full-Stack Programming"
-   ],
-   "date": "2026-12-26",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
-  {
-   "techs": [
-    ".NET",
-    "C#",
-    "SQL"
-   ],
-   "experience": 2,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer",
-   "source": "wwr",
-   "titre": "8-11-.NET Developer",
-   "entreprise": "Focused HR Solutions",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Full-Stack Programming"
-   ],
-   "date": "2026-12-26",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   {
    "techs": [
@@ -644,23 +870,6 @@
    "date": "2026-12-25",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent",
-   "source": "wwr",
-   "titre": "Client Relations Support Coordinator (CRSC) - Temp-to-Permanent",
-   "entreprise": "Prestige Veteran Medical Consulting",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support"
-   ],
-   "date": "2026-12-25",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/prestige-veteran-medical-consulting-client-relations-support-coordinator-crsc-temp-to-permanent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
   },
   {
    "experience": 8,
@@ -1202,45 +1411,6 @@
    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
-   "techs": [
-    "Python",
-    "Kubernetes"
-   ],
-   "experience": 12,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai",
-   "source": "wwr",
-   "titre": "Senior Systems Engineer -- Agentic AI",
-   "entreprise": "NVIDIA",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "DevOps and Sysadmin"
-   ],
-   "date": "2026-12-24",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant",
-   "source": "wwr",
-   "titre": "Incident Response Senior Consultant",
-   "entreprise": "CrowdStrike",
-   "lieu": "Asia Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "DevOps and Sysadmin"
-   ],
-   "date": "2026-12-24",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
    "experience": 2,
    "id": "remoteok-1139487",
    "source": "remoteok",
@@ -1463,23 +1633,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473"
   },
   {
-   "id": "remoteok-1139472",
-   "source": "remoteok",
-   "titre": "Market Unit Leader - Insurance",
-   "entreprise": "WNS Global Services",
-   "lieu": "UK Only",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "programming"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472"
-  },
-  {
    "experience": 8,
    "id": "remoteok-1139471",
    "source": "remoteok",
@@ -1500,7 +1653,7 @@
   {
    "id": "remoteok-1139468",
    "source": "remoteok",
-   "titre": "Work from Home CSR Needed Urgently $6k Monthly",
+   "titre": "$6K Monthly Customer Service Agent",
    "entreprise": "LaBottega USA",
    "lieu": null,
    "zone": "autre",
@@ -1508,14 +1661,15 @@
    "categorie": "ventes",
    "salaire": "200k–240k USD /an",
    "tags": [
-    "sales",
     "customer support",
+    "sales",
     "virtual assistant",
-    "admin"
+    "admin",
+    "marketing"
    ],
    "date": "2026-12-23",
    "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468"
+   "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468"
   },
   {
    "id": "remoteok-1139467",
@@ -2114,8 +2268,8 @@
    "tags": [
     "design",
     "video",
-    "social media",
-    "ecommerce"
+    "ecommerce",
+    "social media"
    ],
    "date": "2026-12-22",
    "expire": null,
@@ -2252,30 +2406,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-job-profile-name-dir-transition-mgmt-unisys-1139426"
   },
   {
-   "techs": [
-    "Python",
-    "SQL",
-    "Kubernetes",
-    "GCP"
-   ],
-   "experience": 10,
-   "id": "remoteok-1139424",
-   "source": "remoteok",
-   "titre": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
-   "entreprise": "Red Hat",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "programming"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424"
-  },
-  {
    "id": "remoteok-1139423",
    "source": "remoteok",
    "titre": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany",
@@ -2369,24 +2499,6 @@
    "date": "2026-12-22",
    "expire": null,
    "url": "https://remoteOK.com/remote-jobs/remote-paid-search-associate-planner-eversana-1139416"
-  },
-  {
-   "experience": 5,
-   "id": "remoteok-1139415",
-   "source": "remoteok",
-   "titre": "Senior Project Manager",
-   "entreprise": "Think Ahead",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": "130k–160k USD /an",
-   "tags": [
-    "exec"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415"
   },
   {
    "techs": [
@@ -2639,127 +2751,6 @@
   },
   {
    "techs": [
-    "Kubernetes"
-   ],
-   "id": "jobicy-153669",
-   "source": "jobicy",
-   "titre": "Graduate Customer Success Manager",
-   "entreprise": "Canonical",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Customer Support & Success"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/153669-graduate-customer-success-manager"
-  },
-  {
-   "techs": [
-    "JavaScript",
-    "Ruby"
-   ],
-   "id": "jobicy-151014",
-   "source": "jobicy",
-   "titre": "Associate Linux Support Engineer",
-   "entreprise": "Canonical",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "support",
-   "salaire": null,
-   "tags": [
-    "Technical Support"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer"
-  },
-  {
-   "techs": [
-    "Python",
-    "Docker",
-    "Kubernetes"
-   ],
-   "id": "jobicy-150994",
-   "source": "jobicy",
-   "titre": "Software Engineer - Secure Container Images",
-   "entreprise": "Canonical",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "Software Engineering"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/150994-software-engineer-secure-container-images"
-  },
-  {
-   "id": "jobicy-146757",
-   "source": "jobicy",
-   "titre": "Finnish Tech Linguistic Tester",
-   "entreprise": "Welo Global",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "QA & Testing"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester"
-  },
-  {
-   "experience": 10,
-   "id": "jobicy-151015",
-   "source": "jobicy",
-   "titre": "Alliances & Channels Leader",
-   "entreprise": "Canonical",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Business Development"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/151015-alliances-channels-leader-2"
-  },
-  {
-   "techs": [
-    "Python",
-    "Kubernetes",
-    "AWS",
-    "Azure"
-   ],
-   "id": "jobicy-151013",
-   "source": "jobicy",
-   "titre": "Distributed Systems Testing Software Engineer, Python / Go",
-   "entreprise": "Canonical",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "QA & Testing"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go"
-  },
-  {
-   "techs": [
     ".NET",
     "Java",
     "Spring",
@@ -2795,6 +2786,23 @@
    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   {
+   "id": "wwr-https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas",
+   "source": "wwr",
+   "titre": "Full-Time Video Editor (Remote, Overseas)",
+   "entreprise": "Awe Inspired",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "design",
+   "salaire": null,
+   "tags": [
+    "Design"
+   ],
+   "date": "2026-12-22",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
+  },
+  {
    "techs": [
     "JavaScript",
     "PHP",
@@ -2815,23 +2823,6 @@
    "date": "2026-12-22",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas",
-   "source": "wwr",
-   "titre": "Full-Time Video Editor (Remote, Overseas)",
-   "entreprise": "Awe Inspired",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [
-    "Design"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
   {
    "experience": 5,
@@ -2870,42 +2861,6 @@
    "date": "2026-12-22",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-  },
-  {
-   "experience": 5,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote",
-   "source": "wwr",
-   "titre": "Digital Product Manager - Site UX (Remote)",
-   "entreprise": "CrowdStrike",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": null,
-   "tags": [
-    "Design"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
-  },
-  {
-   "experience": 7,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads",
-   "source": "wwr",
-   "titre": "Staff Machine Learning Engineer, Ads",
-   "entreprise": "Reddit",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/reddit-staff-machine-learning-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
    "experience": 5,
@@ -3010,43 +2965,6 @@
    "date": "2026-12-17",
    "expire": null,
    "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220"
-  },
-  {
-   "techs": [
-    ".NET"
-   ],
-   "id": "wwr-https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1",
-   "source": "wwr",
-   "titre": "Head of Marketing & Communications",
-   "entreprise": "garden3d",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales and Marketing"
-   ],
-   "date": "2026-12-17",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped",
-   "source": "wwr",
-   "titre": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
-   "entreprise": "Lunavia",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Sales and Marketing"
-   ],
-   "date": "2026-12-17",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote",
@@ -3194,6 +3112,24 @@
    "date": "2026-12-13",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "experience": 4,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal",
+   "source": "wwr",
+   "titre": "Product Designer, Terminal",
+   "entreprise": "Stripe",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "temps-plein",
+   "categorie": "design",
+   "salaire": null,
+   "tags": [
+    "Design"
+   ],
+   "date": "2026-12-13",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
   },
   {
    "techs": [
@@ -3495,74 +3431,6 @@
    "date": "2026-12-10",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/okx-vip-lead-northeast-asia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required",
-   "source": "wwr",
-   "titre": "Mortgage Originator NO EXPERIENCE REQUIRED",
-   "entreprise": "Commercial Realty",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-09",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
-   "source": "wwr",
-   "titre": "Mortgage Loan Originators",
-   "entreprise": "Standard Mortgage Group LLC",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-09",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote",
-   "source": "wwr",
-   "titre": "Senior Title Processor - Remote",
-   "entreprise": "Local Maryland Title Company",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-09",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/local-maryland-title-company-senior-title-processor-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
-  },
-  {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
-   "source": "wwr",
-   "titre": "Tax Preparation",
-   "entreprise": "TAMBRIDGE FINANCIAL GROUP LLC",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Management and Finance"
-   ],
-   "date": "2026-12-09",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/jetbrains-technical-program-manager-business-systems",
@@ -3948,6 +3816,24 @@
    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
   },
   {
+   "experience": 2,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/bright-tax-client-engagement-specialist-expat-tax",
+   "source": "wwr",
+   "titre": "Client Engagement Specialist, Expat Tax",
+   "entreprise": "Bright!Tax",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "contrat",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Sales and Marketing"
+   ],
+   "date": "2026-11-29",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/bright-tax-client-engagement-specialist-expat-tax?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+  },
+  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/appleseed-senior-behavioral-researcher-strategist",
    "source": "wwr",
    "titre": "(Senior) Behavioral Researcher & Strategist",
@@ -4020,26 +3906,6 @@
    "date": "2026-11-03",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/turtles-customer-happiness-advocate-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
-  },
-  {
-   "techs": [
-    ".NET"
-   ],
-   "id": "wwr-https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37",
-   "source": "wwr",
-   "titre": "Online English Teacher",
-   "entreprise": "Native Camp",
-   "lieu": "Anywhere in the World",
-   "zone": "monde",
-   "type": "contrat",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "All Other Remote"
-   ],
-   "date": "2026-10-29",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/native-camp-online-english-teacher-37?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs"
   }
  ]
 }
