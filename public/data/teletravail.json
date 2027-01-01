@@ -1,5 +1,5 @@
 {
- "majLe": "2026-12-31T12:49:22.633Z",
+ "majLe": "2027-01-01T13:22:06.314Z",
  "sources": {
   "remotive": {
    "nom": "Remotive",
@@ -24,6 +24,122 @@
  },
  "offres": [
   {
+   "experience": 1,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative",
+   "source": "wwr",
+   "titre": "Customer Care Representative",
+   "entreprise": "Resolv.Global",
+   "lieu": "North America Only",
+   "zone": "autre",
+   "type": "contrat",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "Customer Support"
+   ],
+   "date": "2027-01-01",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  {
+   "techs": [
+    "SQL"
+   ],
+   "horsTeletravail": true,
+   "experience": 10,
+   "id": "remoteok-1139615",
+   "source": "remoteok",
+   "titre": "Sr. Manager, Core Operations",
+   "entreprise": "Samsara",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "finance",
+   "salaire": null,
+   "tags": [
+    "exec"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615"
+  },
+  {
+   "horsTeletravail": true,
+   "experience": 2,
+   "id": "remoteok-1139614",
+   "source": "remoteok",
+   "titre": "Account Executive, Commercial - Private Equity",
+   "entreprise": "Zscaler",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "sales"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614"
+  },
+  {
+   "experience": 5,
+   "id": "remoteok-1139611",
+   "source": "remoteok",
+   "titre": "Enterprise Account Director, Department of Defense",
+   "entreprise": "Yubico Inc.",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "devops"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611"
+  },
+  {
+   "id": "remoteok-1139610",
+   "source": "remoteok",
+   "titre": "Senior Advertising Account Executive",
+   "entreprise": "6sense",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "sales"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610"
+  },
+  {
+   "experience": 1,
+   "id": "remoteok-1139609",
+   "source": "remoteok",
+   "titre": "Registered Dietitian",
+   "entreprise": "Nabi",
+   "lieu": "Shreveport",
+   "zone": "autre",
+   "type": "temps-partiel",
+   "categorie": "support",
+   "salaire": "65k–90k USD /an",
+   "tags": [
+    "education",
+    "consulting",
+    "customer support",
+    "exec",
+    "medical"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609"
+  },
+  {
    "experience": 10,
    "id": "jobicy-173676",
    "source": "jobicy",
@@ -42,6 +158,26 @@
    "url": "https://jobicy.com/jobs/173676-hr-business-partner"
   },
   {
+   "techs": [
+    "SQL"
+   ],
+   "id": "wwr-https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst",
+   "source": "wwr",
+   "titre": "Customer Implementation Analyst",
+   "entreprise": "POS+",
+   "lieu": "Anywhere in the World",
+   "zone": "monde",
+   "type": "contrat",
+   "categorie": "support",
+   "salaire": null,
+   "tags": [
+    "Customer Support"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/pos-customer-implementation-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+  },
+  {
    "experience": 1,
    "id": "wwr-https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer",
    "source": "wwr",
@@ -58,6 +194,90 @@
    "date": "2026-12-31",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/lattitude-recruiting-llc-mortgage-loan-officer?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "techs": [
+    "Python",
+    "Docker",
+    "Kubernetes"
+   ],
+   "experience": 5,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+   "source": "wwr",
+   "titre": "Senior DevOps Engineer - Robotics Simulation",
+   "entreprise": "NVIDIA",
+   "lieu": "Canada Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  {
+   "techs": [
+    "Python",
+    "Node.js",
+    "Ruby",
+    "Kubernetes"
+   ],
+   "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda",
+   "source": "wwr",
+   "titre": "Senior Infrastructure Engineer, Kubernetes Platform – EDA",
+   "entreprise": "NVIDIA",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  {
+   "horsTeletravail": true,
+   "experience": 8,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists",
+   "source": "wwr",
+   "titre": "Regional Sales Director, Asset Tags, Product Specialists",
+   "entreprise": "Samsara",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Product"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-asset-tags-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+  },
+  {
+   "horsTeletravail": true,
+   "experience": 8,
+   "id": "wwr-https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists",
+   "source": "wwr",
+   "titre": "Regional Sales Director, Connected Asset Maintenance, Product Specialists",
+   "entreprise": "Samsara",
+   "lieu": "USA Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "Product"
+   ],
+   "date": "2026-12-31",
+   "expire": null,
+   "url": "https://weworkremotely.com/remote-jobs/samsara-regional-sales-director-connected-asset-maintenance-product-specialists?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist",
@@ -103,38 +323,168 @@
    "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/medical-guardian-member-support-specialist",
-   "source": "wwr",
-   "titre": "Member Support Specialist",
-   "entreprise": "Medical Guardian",
-   "lieu": "USA Only",
+   "experience": 2,
+   "id": "remoteok-1139608",
+   "source": "remoteok",
+   "titre": "Senior Technical Recruiter (Remote Opportunity)",
+   "entreprise": "VetsEZ",
+   "lieu": "US Only",
    "zone": "autre",
    "type": "temps-plein",
-   "categorie": "support",
+   "categorie": "finance",
    "salaire": null,
    "tags": [
-    "Customer Support"
+    "exec"
    ],
-   "date": "2026-12-31",
+   "date": "2026-12-30",
    "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/medical-guardian-member-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-recruiter-remote-opportunity-vetsez-1139608"
   },
   {
-   "id": "wwr-https://weworkremotely.com/remote-jobs/halo-collar-customer-support-agent",
-   "source": "wwr",
-   "titre": "Customer Support Agent",
-   "entreprise": "Halo Collar",
-   "lieu": "USA Only",
+   "experience": 4,
+   "id": "remoteok-1139604",
+   "source": "remoteok",
+   "titre": "Practice Growth Specialist",
+   "entreprise": "Fullscript",
+   "lieu": "Canada Only",
    "zone": "autre",
    "type": "temps-plein",
-   "categorie": "support",
+   "categorie": "marketing",
    "salaire": null,
    "tags": [
-    "Customer Support"
+    "customer support"
    ],
-   "date": "2026-12-31",
+   "date": "2026-12-30",
    "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/halo-collar-customer-support-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs"
+   "url": "https://remoteOK.com/remote-jobs/remote-practice-growth-specialist-fullscript-1139604"
+  },
+  {
+   "id": "remoteok-1139602",
+   "source": "remoteok",
+   "titre": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+   "entreprise": "CrowdStrike",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "data",
+   "salaire": null,
+   "tags": [
+    "devops"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602"
+  },
+  {
+   "techs": [
+    "Python",
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "experience": 4,
+   "id": "remoteok-1139601",
+   "source": "remoteok",
+   "titre": "DevOps Engineer (US Remote)",
+   "entreprise": "Motorola Solutions",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "devops"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601"
+  },
+  {
+   "experience": 5,
+   "id": "remoteok-1139600",
+   "source": "remoteok",
+   "titre": "Technical Writer (Remote Opportunity)",
+   "entreprise": "Mind Computing",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "redaction",
+   "salaire": "65k–75k USD /an",
+   "tags": [
+    "other"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600"
+  },
+  {
+   "experience": 5,
+   "id": "remoteok-1139595",
+   "source": "remoteok",
+   "titre": "UI/UX Designer (Remote Opportunity)",
+   "entreprise": "Mind Computing",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "design",
+   "salaire": "75k–85k USD /an",
+   "tags": [
+    "design"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595"
+  },
+  {
+   "id": "remoteok-1139594",
+   "source": "remoteok",
+   "titre": "Senior COBOL Programmer, zOS Mainframe",
+   "entreprise": "Unisys",
+   "lieu": "US Only",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "dev",
+   "salaire": null,
+   "tags": [
+    "programming"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594"
+  },
+  {
+   "id": "remoteok-1139593",
+   "source": "remoteok",
+   "titre": "Senior Account Executive - Inbound Sales",
+   "entreprise": "BrowserStack",
+   "lieu": "Asia",
+   "zone": "autre",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "sales"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-inbound-sales-browserstack-1139593"
+  },
+  {
+   "id": "remoteok-1139590",
+   "source": "remoteok",
+   "titre": "Regional Sales Manager, Public Sector (Transport)",
+   "entreprise": "CrowdStrike",
+   "lieu": "UK Only",
+   "zone": "europe",
+   "type": "temps-plein",
+   "categorie": "ventes",
+   "salaire": null,
+   "tags": [
+    "sales"
+   ],
+   "date": "2026-12-30",
+   "expire": null,
+   "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590"
   },
   {
    "horsTeletravail": true,
@@ -1193,27 +1543,6 @@
    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
-   "techs": [
-    "Kubernetes"
-   ],
-   "experience": 7,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager",
-   "source": "wwr",
-   "titre": "Sales Account Manager",
-   "entreprise": "Red Hat",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "DevOps and Sysadmin"
-   ],
-   "date": "2026-12-28",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
    "id": "remoteok-1139538",
    "source": "remoteok",
    "titre": "Content Orchestrator",
@@ -1562,23 +1891,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520"
   },
   {
-   "id": "jobicy-171502",
-   "source": "jobicy",
-   "titre": "Business Development Representative",
-   "entreprise": "Canonical",
-   "lieu": "Anywhere",
-   "zone": "monde",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "Business Development"
-   ],
-   "date": "2026-12-25",
-   "expire": null,
-   "url": "https://jobicy.com/jobs/171502-business-development-representative-32"
-  },
-  {
    "techs": [
     "Python",
     "SQL",
@@ -1602,28 +1914,6 @@
    "date": "2026-12-25",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "techs": [
-    "Python",
-    "Kubernetes"
-   ],
-   "experience": 3,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
-   "source": "wwr",
-   "titre": "Machine Learning Platform Engineer",
-   "entreprise": "Reddit",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "DevOps and Sysadmin"
-   ],
-   "date": "2026-12-25",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "experience": 8,
@@ -2524,30 +2814,6 @@
   {
    "techs": [
     "Python",
-    "AWS",
-    "Azure",
-    "GCP"
-   ],
-   "experience": 2,
-   "id": "remoteok-1139453",
-   "source": "remoteok",
-   "titre": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-   "entreprise": "CrowdStrike",
-   "lieu": "Asia",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "devops"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453"
-  },
-  {
-   "techs": [
-    "Python",
     "Node.js",
     "Kubernetes"
    ],
@@ -2604,108 +2870,6 @@
    "date": "2026-12-23",
    "expire": null,
    "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449"
-  },
-  {
-   "techs": [
-    "Java",
-    "Python",
-    "Kubernetes"
-   ],
-   "experience": 13,
-   "id": "remoteok-1139447",
-   "source": "remoteok",
-   "titre": "Senior Staff Software Engineer (R14418)",
-   "entreprise": "Oportun",
-   "lieu": "Asia",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "programming"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447"
-  },
-  {
-   "id": "remoteok-1139443",
-   "source": "remoteok",
-   "titre": "New Business Account Executive - West",
-   "entreprise": "GitLab",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "sales"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-west-gitlab-1139443"
-  },
-  {
-   "experience": 5,
-   "id": "remoteok-1139442",
-   "source": "remoteok",
-   "titre": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
-   "entreprise": "Glean",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "ventes",
-   "salaire": null,
-   "tags": [
-    "sales"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442"
-  },
-  {
-   "techs": [
-    "Java",
-    "Python",
-    "SQL",
-    "Docker",
-    "Kubernetes",
-    "AWS"
-   ],
-   "experience": 10,
-   "id": "remoteok-1139441",
-   "source": "remoteok",
-   "titre": "Staff Software Engineer - Backend",
-   "entreprise": "agiloft",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "product"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441"
-  },
-  {
-   "experience": 8,
-   "id": "remoteok-1139440",
-   "source": "remoteok",
-   "titre": "Director, Corporate Strategy",
-   "entreprise": "Lyra Health",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": "188k–259k USD /an",
-   "tags": [
-    "programming"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-director-corporate-strategy-lyra-health-1139440"
   },
   {
    "experience": 5,
@@ -2779,47 +2943,6 @@
    "url": "https://weworkremotely.com/remote-jobs/fiserv-technical-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
-   "experience": 7,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/snowflake-principal-program-manager-migrations",
-   "source": "wwr",
-   "titre": "Principal Program Manager - Migrations",
-   "entreprise": "Snowflake",
-   "lieu": "Canada Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/snowflake-principal-program-manager-migrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-  },
-  {
-   "techs": [
-    "AWS",
-    "Azure",
-    "GCP"
-   ],
-   "experience": 8,
-   "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance",
-   "source": "wwr",
-   "titre": "Staff Product Manager, Compliance",
-   "entreprise": "ClickHouse",
-   "lieu": "USA Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "finance",
-   "salaire": null,
-   "tags": [
-    "Product"
-   ],
-   "date": "2026-12-23",
-   "expire": null,
-   "url": "https://weworkremotely.com/remote-jobs/clickhouse-staff-product-manager-compliance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-  },
-  {
    "id": "wwr-https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events",
    "source": "wwr",
    "titre": "Staff Product Designer, AI Automations and Events",
@@ -2852,159 +2975,6 @@
    "date": "2026-12-23",
    "expire": null,
    "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
-  },
-  {
-   "techs": [
-    "Spring"
-   ],
-   "id": "remoteok-1139438",
-   "source": "remoteok",
-   "titre": "Solutions Engineer Management (India, Bangalore, Remote)",
-   "entreprise": "Broadcom",
-   "lieu": "Asia",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "devops"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438"
-  },
-  {
-   "id": "remoteok-1139436",
-   "source": "remoteok",
-   "titre": "Video Editor",
-   "entreprise": "Awe Inspired",
-   "lieu": null,
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "design",
-   "salaire": "30k–50k USD /an",
-   "tags": [
-    "design",
-    "video",
-    "ecommerce",
-    "social media"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436"
-  },
-  {
-   "id": "remoteok-1139433",
-   "source": "remoteok",
-   "titre": "Sr. Product Marketing Manager",
-   "entreprise": "Super Dispatch",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "marketing",
-   "salaire": "110k–125k USD /an",
-   "tags": [
-    "marketing"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433"
-  },
-  {
-   "experience": 2,
-   "id": "remoteok-1139431",
-   "source": "remoteok",
-   "titre": "Audit/Accounting AI Solutions Specialist",
-   "entreprise": "Thomson Reuters",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "data",
-   "salaire": null,
-   "tags": [
-    "finance"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431"
-  },
-  {
-   "techs": [
-    "Python"
-   ],
-   "experience": 3,
-   "id": "remoteok-1139430",
-   "source": "remoteok",
-   "titre": "Monitoring Engineer",
-   "entreprise": "Unisys",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "devops"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430"
-  },
-  {
-   "techs": [
-    "SQL",
-    "GCP"
-   ],
-   "experience": 25,
-   "id": "remoteok-1139429",
-   "source": "remoteok",
-   "titre": "GCP Cloud Administrator",
-   "entreprise": "Rackspace",
-   "lieu": "Asia",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "devops"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429"
-  },
-  {
-   "experience": 8,
-   "id": "remoteok-1139426",
-   "source": "remoteok",
-   "titre": "Job Profile Name Dir Transition Mgmt",
-   "entreprise": "Unisys",
-   "lieu": "US Only",
-   "zone": "autre",
-   "type": "temps-plein",
-   "categorie": "autres",
-   "salaire": null,
-   "tags": [
-    "other"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-job-profile-name-dir-transition-mgmt-unisys-1139426"
-  },
-  {
-   "id": "remoteok-1139423",
-   "source": "remoteok",
-   "titre": "Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany",
-   "entreprise": "Syneos Health",
-   "lieu": "Europe",
-   "zone": "europe",
-   "type": "temps-plein",
-   "categorie": "dev",
-   "salaire": null,
-   "tags": [
-    "programming"
-   ],
-   "date": "2026-12-22",
-   "expire": null,
-   "url": "https://remoteOK.com/remote-jobs/remote-talent-acquisition-specialist-fixed-term-contract-12-months-based-in-germany-syneos-health-1139423"
   },
   {
    "id": "wwr-https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas",
